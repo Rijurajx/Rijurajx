@@ -1,255 +1,610 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 676" width="960" height="676" role="img" aria-labelledby="title desc">
 <title id="title">Riju Raj Datta — The Observatory</title><desc id="desc">Software engineer exploring intelligent systems, trustworthy infrastructure and human experiences. Selected projects include VOID, Lanthorn, Prapti, Sentinel, SafePay and SceneSetu.</desc>
-<style>@keyframes orbit-spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}@keyframes disk-shimmer{0%,100%{opacity:.22}50%{opacity:.96}}.orbit-ring{transform-origin:215px 225px;animation:orbit-spin 28s linear infinite}.horizon-ring{transform-origin:215px 228px;animation:orbit-spin 42s linear infinite}.disk-glyph{animation:disk-shimmer 4.5s ease-in-out infinite}a text{transition:opacity .2s}a:hover text{opacity:.78}</style>
+<style>a text{transition:opacity .2s}a:hover text{opacity:.78}</style>
 <rect x="0.5" y="0.5" width="959" height="675" rx="12" fill="#101112" stroke="#34383a"/>
 <circle cx="28.00" cy="29.00" r="4" fill="#ecece8" opacity="1"/>
 <text x="43" y="34" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="14" font-weight="700" text-anchor="start" >THE OBSERVATORY</text>
 <text x="932" y="34" fill="#a6a8a7" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="12" font-weight="400" text-anchor="end" >PERSONAL SYSTEM / @RIJURAJX</text>
 <path d="M24 51 L936 51" fill="none" stroke="#34383a" stroke-width="1" />
-<g class="horizon-ring">
-<text x="204.28" y="156.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.40">:</text>
-<text x="218.57" y="156.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.43">:</text>
-<text x="175.68" y="166.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.51">·</text>
-<text x="182.82" y="166.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.52">·</text>
-<text x="189.97" y="166.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.71">*</text>
-<text x="197.12" y="166.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.87">#</text>
-<text x="204.28" y="166.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.95">#</text>
-<text x="211.43" y="166.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.96">@</text>
-<text x="218.57" y="166.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.96">@</text>
-<text x="225.72" y="166.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.95">#</text>
-<text x="232.88" y="166.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.87">#</text>
-<text x="240.03" y="166.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.71">*</text>
-<text x="175.68" y="175.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.80">o</text>
-<text x="182.82" y="175.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.96">@</text>
-<text x="189.97" y="175.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.88">#</text>
-<text x="218.57" y="175.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.51">·</text>
-<text x="232.88" y="175.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.70">*</text>
-<text x="240.03" y="175.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.88">#</text>
-<text x="247.18" y="175.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.96">@</text>
-<text x="254.32" y="175.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.80">o</text>
-<text x="168.53" y="185.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.93">#</text>
-<text x="175.68" y="185.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.89">#</text>
-<text x="254.32" y="185.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.89">#</text>
-<text x="261.48" y="185.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.93">#</text>
-<text x="161.38" y="194.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.93">#</text>
-<text x="168.53" y="194.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.84">o</text>
-<text x="261.48" y="194.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.84">o</text>
-<text x="268.62" y="194.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.93">#</text>
-<text x="161.38" y="204.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.92">#</text>
-<text x="268.62" y="204.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.92">#</text>
-<text x="275.77" y="204.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.81">o</text>
-<text x="147.07" y="213.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.52">·</text>
-<text x="154.22" y="213.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.95">#</text>
-<text x="161.38" y="213.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.72">*</text>
-<text x="268.62" y="213.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.72">*</text>
-<text x="275.77" y="213.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.95">#</text>
-<text x="154.22" y="223.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.96">@</text>
-<text x="268.62" y="223.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.60">+</text>
-<text x="275.77" y="223.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.96">@</text>
-<text x="147.07" y="232.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.61">+</text>
-<text x="154.22" y="232.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.96">@</text>
-<text x="268.62" y="232.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.60">+</text>
-<text x="282.93" y="232.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.61">+</text>
-<text x="154.22" y="242.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.95">#</text>
-<text x="161.38" y="242.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.72">*</text>
-<text x="268.62" y="242.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.72">*</text>
-<text x="275.77" y="242.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.95">#</text>
-<text x="161.38" y="251.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.92">#</text>
-<text x="268.62" y="251.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.92">#</text>
-<text x="275.77" y="251.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.81">o</text>
-<text x="161.38" y="261.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.93">#</text>
-<text x="168.53" y="261.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.84">o</text>
-<text x="261.48" y="261.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.84">o</text>
-<text x="268.62" y="261.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.93">#</text>
-<text x="168.53" y="270.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.93">#</text>
-<text x="175.68" y="270.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.89">#</text>
-<text x="254.32" y="270.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.89">#</text>
-<text x="261.48" y="270.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.93">#</text>
-<text x="175.68" y="280.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.80">o</text>
-<text x="182.82" y="280.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.96">@</text>
-<text x="189.97" y="280.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.88">#</text>
-<text x="197.12" y="280.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.70">*</text>
-<text x="240.03" y="280.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.88">#</text>
-<text x="247.18" y="280.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.96">@</text>
-<text x="189.97" y="289.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.71">*</text>
-<text x="197.12" y="289.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.87">#</text>
-<text x="204.28" y="289.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.95">#</text>
-<text x="211.43" y="289.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.96">@</text>
-<text x="218.57" y="289.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.96">@</text>
-<text x="225.72" y="289.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.95">#</text>
-<text x="232.88" y="289.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.87">#</text>
-<text x="240.03" y="289.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.71">*</text>
-</g>
-<text x="290.07" y="99.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-1.21s" opacity="0.42">:</text>
-<text x="354.43" y="99.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-1.30s" opacity="0.42">:</text>
-<text x="240.03" y="147.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-1.14s" opacity="0.40">:</text>
-<text x="89.88" y="166.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-0.40s" opacity="0.49">:</text>
-<text x="104.17" y="166.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-0.47s" opacity="0.53">·</text>
-<text x="111.32" y="166.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-0.51s" opacity="0.53">·</text>
-<text x="125.62" y="166.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-0.58s" opacity="0.51">·</text>
-<text x="139.93" y="166.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-0.66s" opacity="0.48">:</text>
-<text x="154.22" y="166.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-0.75s" opacity="0.48">:</text>
-<text x="168.53" y="166.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-0.83s" opacity="0.50">·</text>
-<text x="268.62" y="166.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-1.26s" opacity="0.44">:</text>
-<text x="89.88" y="175.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-0.30s" opacity="0.50">·</text>
-<text x="104.17" y="175.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-0.38s" opacity="0.60">+</text>
-<text x="111.32" y="175.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-0.41s" opacity="0.58">·</text>
-<text x="118.47" y="175.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-0.45s" opacity="0.53">·</text>
-<text x="132.77" y="175.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-0.54s" opacity="0.51">·</text>
-<text x="139.93" y="175.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-0.59s" opacity="0.53">·</text>
-<text x="197.12" y="175.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-0.96s" opacity="0.71">*</text>
-<text x="204.28" y="175.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-1.00s" opacity="0.74">*</text>
-<text x="211.43" y="175.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-1.04s" opacity="0.64">+</text>
-<text x="275.77" y="175.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-1.31s" opacity="0.41">:</text>
-<text x="61.28" y="185.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-0.08s" opacity="0.49">·</text>
-<text x="68.42" y="185.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-0.10s" opacity="0.53">·</text>
-<text x="111.32" y="185.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-0.30s" opacity="0.80">o</text>
-<text x="118.47" y="185.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-0.34s" opacity="0.96">@</text>
-<text x="125.62" y="185.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-0.38s" opacity="0.96">@</text>
-<text x="132.77" y="185.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-0.43s" opacity="0.84">o</text>
-<text x="139.93" y="185.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-0.48s" opacity="0.70">*</text>
-<text x="154.22" y="185.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-0.59s" opacity="0.55">·</text>
-<text x="182.82" y="185.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-0.83s" opacity="0.60">+</text>
-<text x="247.18" y="185.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-1.24s" opacity="0.66">+</text>
-<text x="68.42" y="194.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-4.49s" opacity="0.53">·</text>
-<text x="75.57" y="194.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-0.01s" opacity="0.54">·</text>
-<text x="82.72" y="194.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-0.03s" opacity="0.55">·</text>
-<text x="89.88" y="194.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-0.06s" opacity="0.48">:</text>
-<text x="97.02" y="194.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-0.09s" opacity="0.70">*</text>
-<text x="104.17" y="194.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-0.12s" opacity="0.96">@</text>
-<text x="111.32" y="194.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-0.15s" opacity="0.88">#</text>
-<text x="118.47" y="194.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-0.19s" opacity="0.59">+</text>
-<text x="125.62" y="194.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-0.24s" opacity="0.53">·</text>
-<text x="139.93" y="194.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-0.34s" opacity="0.67">+</text>
-<text x="147.07" y="194.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-0.40s" opacity="0.61">+</text>
-<text x="297.23" y="194.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-1.47s" opacity="0.52">·</text>
-<text x="304.38" y="194.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-1.49s" opacity="0.45">:</text>
-<text x="89.88" y="204.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-4.42s" opacity="0.51">·</text>
-<text x="97.02" y="204.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-4.44s" opacity="0.85">o</text>
-<text x="104.17" y="204.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-4.46s" opacity="0.96">@</text>
-<text x="111.32" y="204.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-4.49s" opacity="0.62">+</text>
-<text x="118.47" y="204.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-0.02s" opacity="0.55">·</text>
-<text x="125.62" y="204.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-0.06s" opacity="0.68">*</text>
-<text x="261.48" y="204.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-1.42s" opacity="0.78">o</text>
-<text x="282.93" y="204.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-1.50s" opacity="0.74">*</text>
-<text x="290.07" y="204.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-1.52s" opacity="0.82">o</text>
-<text x="318.68" y="204.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-1.59s" opacity="0.51">·</text>
-<text x="68.42" y="213.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-4.25s" opacity="0.53">·</text>
-<text x="89.88" y="213.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-4.28s" opacity="0.49">:</text>
-<text x="104.17" y="213.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-4.31s" opacity="0.96">@</text>
-<text x="111.32" y="213.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-4.32s" opacity="0.69">*</text>
-<text x="125.62" y="213.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-4.36s" opacity="0.68">*</text>
-<text x="282.93" y="213.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-1.60s" opacity="0.90">#</text>
-<text x="290.07" y="213.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-1.62s" opacity="0.69">*</text>
-<text x="297.23" y="213.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-1.64s" opacity="0.64">+</text>
-<text x="304.38" y="213.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-1.65s" opacity="0.90">#</text>
-<text x="311.52" y="213.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-1.66s" opacity="0.54">·</text>
-<text x="332.98" y="213.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-1.69s" opacity="0.52">·</text>
-<text x="68.42" y="223.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-4.14s" opacity="0.45">:</text>
-<text x="75.57" y="223.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-4.15s" opacity="0.53">·</text>
-<text x="82.72" y="223.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-4.15s" opacity="0.50">·</text>
-<text x="89.88" y="223.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-4.15s" opacity="0.59">+</text>
-<text x="97.02" y="223.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-4.16s" opacity="0.49">·</text>
-<text x="104.17" y="223.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-4.16s" opacity="0.70">*</text>
-<text x="111.32" y="223.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-4.17s" opacity="0.96">@</text>
-<text x="118.47" y="223.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-4.17s" opacity="0.65">+</text>
-<text x="125.62" y="223.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-4.18s" opacity="0.55">·</text>
-<text x="132.77" y="223.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-4.19s" opacity="0.66">+</text>
-<text x="139.93" y="223.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-4.19s" opacity="0.45">:</text>
-<text x="297.23" y="223.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-1.77s" opacity="0.89">#</text>
-<text x="304.38" y="223.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-1.77s" opacity="0.62">+</text>
-<text x="311.52" y="223.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-1.78s" opacity="0.73">*</text>
-<text x="318.68" y="223.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-1.78s" opacity="0.86">#</text>
-<text x="347.27" y="223.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-1.80s" opacity="0.51">·</text>
-<text x="354.43" y="223.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-1.80s" opacity="0.41">:</text>
-<text x="89.88" y="232.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-4.04s" opacity="0.53">·</text>
-<text x="97.02" y="232.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-4.04s" opacity="0.55">·</text>
-<text x="111.32" y="232.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-4.03s" opacity="0.53">·</text>
-<text x="118.47" y="232.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-4.03s" opacity="0.92">#</text>
-<text x="125.62" y="232.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-4.02s" opacity="0.87">#</text>
-<text x="290.07" y="232.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-1.94s" opacity="0.46">:</text>
-<text x="304.38" y="232.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-1.93s" opacity="0.82">o</text>
-<text x="311.52" y="232.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-1.92s" opacity="0.72">*</text>
-<text x="318.68" y="232.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-1.92s" opacity="0.62">+</text>
-<text x="325.82" y="232.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-1.91s" opacity="0.93">#</text>
-<text x="332.98" y="232.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-1.91s" opacity="0.57">·</text>
-<text x="361.58" y="232.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-1.89s" opacity="0.45">:</text>
-<text x="104.17" y="242.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-3.93s" opacity="0.52">·</text>
-<text x="111.32" y="242.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-3.92s" opacity="0.58">·</text>
-<text x="118.47" y="242.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-3.91s" opacity="0.60">+</text>
-<text x="125.62" y="242.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-3.90s" opacity="0.52">·</text>
-<text x="132.77" y="242.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-3.89s" opacity="0.89">#</text>
-<text x="139.93" y="242.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-3.87s" opacity="0.92">#</text>
-<text x="147.07" y="242.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-3.85s" opacity="0.54">·</text>
-<text x="311.52" y="242.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-2.09s" opacity="0.87">#</text>
-<text x="318.68" y="242.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-2.07s" opacity="0.63">+</text>
-<text x="332.98" y="242.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-2.04s" opacity="0.92">#</text>
-<text x="340.12" y="242.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-2.03s" opacity="0.52">·</text>
-<text x="354.43" y="242.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-2.01s" opacity="0.50">·</text>
-<text x="361.58" y="242.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-2.00s" opacity="0.53">·</text>
-<text x="368.73" y="242.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-1.99s" opacity="0.45">:</text>
-<text x="118.47" y="251.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-3.82s" opacity="0.53">·</text>
-<text x="132.77" y="251.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-3.79s" opacity="0.66">+</text>
-<text x="139.93" y="251.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-3.77s" opacity="0.55">·</text>
-<text x="147.07" y="251.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-3.75s" opacity="0.61">+</text>
-<text x="154.22" y="251.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-3.73s" opacity="0.96">@</text>
-<text x="168.53" y="251.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-3.67s" opacity="0.53">·</text>
-<text x="282.93" y="251.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-2.45s" opacity="0.42">:</text>
-<text x="304.38" y="251.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-2.31s" opacity="0.58">·</text>
-<text x="311.52" y="251.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-2.27s" opacity="0.86">#</text>
-<text x="318.68" y="251.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-2.24s" opacity="0.66">+</text>
-<text x="325.82" y="251.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-2.21s" opacity="0.62">+</text>
-<text x="332.98" y="251.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-2.19s" opacity="0.94">#</text>
-<text x="340.12" y="251.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-2.17s" opacity="0.67">+</text>
-<text x="347.27" y="251.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-2.15s" opacity="0.45">:</text>
-<text x="375.88" y="251.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-2.09s" opacity="0.42">:</text>
-<text x="139.93" y="261.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-3.70s" opacity="0.52">·</text>
-<text x="154.22" y="261.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-3.66s" opacity="0.69">*</text>
-<text x="290.07" y="261.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-2.59s" opacity="0.47">:</text>
-<text x="297.23" y="261.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-2.53s" opacity="0.69">*</text>
-<text x="304.38" y="261.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-2.49s" opacity="0.87">#</text>
-<text x="318.68" y="261.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-2.40s" opacity="0.55">·</text>
-<text x="325.82" y="261.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-2.37s" opacity="0.81">o</text>
-<text x="332.98" y="261.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-2.34s" opacity="0.91">#</text>
-<text x="347.27" y="261.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-2.28s" opacity="0.46">:</text>
-<text x="354.43" y="261.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-2.26s" opacity="0.52">·</text>
-<text x="361.58" y="261.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-2.24s" opacity="0.53">·</text>
-<text x="375.88" y="261.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-2.20s" opacity="0.44">:</text>
-<text x="154.22" y="270.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-3.60s" opacity="0.51">·</text>
-<text x="182.82" y="270.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-3.49s" opacity="0.72">*</text>
-<text x="247.18" y="270.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-3.08s" opacity="0.87">#</text>
-<text x="268.62" y="270.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-2.90s" opacity="0.88">#</text>
-<text x="275.77" y="270.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-2.84s" opacity="0.91">#</text>
-<text x="282.93" y="270.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-2.79s" opacity="0.88">#</text>
-<text x="290.07" y="270.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-2.73s" opacity="0.77">o</text>
-<text x="304.38" y="270.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-2.63s" opacity="0.56">·</text>
-<text x="311.52" y="270.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-2.59s" opacity="0.73">*</text>
-<text x="318.68" y="270.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-2.55s" opacity="0.92">#</text>
-<text x="325.82" y="270.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-2.51s" opacity="0.83">o</text>
-<text x="347.27" y="270.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-2.41s" opacity="0.52">·</text>
-<text x="218.57" y="280.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-3.29s" opacity="0.58">·</text>
-<text x="225.72" y="280.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-3.25s" opacity="0.71">*</text>
-<text x="232.88" y="280.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-3.21s" opacity="0.80">o</text>
-<text x="254.32" y="280.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-3.08s" opacity="0.82">o</text>
-<text x="261.48" y="280.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-3.03s" opacity="0.82">o</text>
-<text x="268.62" y="280.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-2.98s" opacity="0.83">o</text>
-<text x="275.77" y="280.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-2.93s" opacity="0.86">o</text>
-<text x="282.93" y="280.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-2.88s" opacity="0.89">#</text>
-<text x="290.07" y="280.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-2.84s" opacity="0.90">#</text>
-<text x="297.23" y="280.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-2.79s" opacity="0.85">o</text>
-<text x="304.38" y="280.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-2.75s" opacity="0.72">*</text>
-<text x="318.68" y="280.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-2.66s" opacity="0.45">:</text>
-<text x="347.27" y="280.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-2.52s" opacity="0.53">·</text>
-<text x="254.32" y="289.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-3.12s" opacity="0.51">·</text>
-<text x="268.62" y="289.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-3.04s" opacity="0.49">:</text>
-<text x="304.38" y="289.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-2.83s" opacity="0.51">·</text>
-<text x="340.12" y="289.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-2.65s" opacity="0.49">:</text>
-<text x="347.27" y="289.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-2.62s" opacity="0.44">:</text>
-<text x="204.28" y="308.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-3.35s" opacity="0.41">:</text>
-<text x="225.72" y="308.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-3.28s" opacity="0.44">:</text>
-<text x="118.47" y="318.25" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-3.55s" opacity="0.42">:</text>
-<text x="304.38" y="346.75" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" class="disk-glyph" style="animation-delay:-3.08s" opacity="0.42">:</text>
-<circle class="orbit-ring" cx="215" cy="225" r="107" fill="none" stroke="#34383a" stroke-dasharray="2 8"/>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.42">:<animateMotion dur="68.02s" begin="-52.25s" repeatCount="indefinite" path="M 591.08,316.06 A 386.25,142.91 13.18 0 1 -161.08,139.94 A 386.25,142.91 13.18 0 1 591.08,316.06"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.42">:<animateMotion dur="77.09s" begin="-60.84s" repeatCount="indefinite" path="M 640.10,327.53 A 436.59,161.54 13.18 0 1 -210.10,128.47 A 436.59,161.54 13.18 0 1 640.10,327.53"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.40">:<animateMotion dur="39.54s" begin="-29.82s" repeatCount="indefinite" path="M 436.99,279.98 A 227.99,84.36 13.18 0 1 -6.99,176.02 A 227.99,84.36 13.18 0 1 436.99,279.98"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.40">:<animateMotion dur="14.41s" begin="-10.47s" repeatCount="indefinite" path="M 287.05,228.00 A 72.05,72.05 0.00 0 1 142.95,228.00 A 72.05,72.05 0.00 0 1 287.05,228.00"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.43">:<animateMotion dur="14.25s" begin="-10.80s" repeatCount="indefinite" path="M 286.34,228.00 A 71.34,71.34 0.00 0 1 143.66,228.00 A 71.34,71.34 0.00 0 1 286.34,228.00"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.49">:<animateMotion dur="27.39s" begin="-16.14s" repeatCount="indefinite" path="M 371.29,264.59 A 160.51,59.39 13.18 0 1 58.71,191.41 A 160.51,59.39 13.18 0 1 371.29,264.59"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.53">·<animateMotion dur="26.24s" begin="-15.87s" repeatCount="indefinite" path="M 365.07,263.14 A 154.13,57.03 13.18 0 1 64.93,192.86 A 154.13,57.03 13.18 0 1 365.07,263.14"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.53">·<animateMotion dur="25.77s" begin="-15.79s" repeatCount="indefinite" path="M 362.52,262.54 A 151.51,56.06 13.18 0 1 67.48,193.46 A 151.51,56.06 13.18 0 1 362.52,262.54"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.51">·<animateMotion dur="25.05s" begin="-15.78s" repeatCount="indefinite" path="M 358.63,261.63 A 147.52,54.58 13.18 0 1 71.37,194.37 A 147.52,54.58 13.18 0 1 358.63,261.63"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.48">:<animateMotion dur="24.65s" begin="-15.97s" repeatCount="indefinite" path="M 356.47,261.12 A 145.30,53.76 13.18 0 1 73.53,194.88 A 145.30,53.76 13.18 0 1 356.47,261.12"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.48">:<animateMotion dur="24.59s" begin="-16.37s" repeatCount="indefinite" path="M 356.11,261.04 A 144.93,53.62 13.18 0 1 73.89,194.96 A 144.93,53.62 13.18 0 1 356.11,261.04"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.50">·<animateMotion dur="24.86s" begin="-16.99s" repeatCount="indefinite" path="M 357.56,261.38 A 146.42,54.18 13.18 0 1 72.44,194.62 A 146.42,54.18 13.18 0 1 357.56,261.38"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.51">·<animateMotion dur="14.67s" begin="-9.68s" repeatCount="indefinite" path="M 288.21,228.00 A 73.21,73.21 0.00 0 1 141.79,228.00 A 73.21,73.21 0.00 0 1 288.21,228.00"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.52">·<animateMotion dur="13.88s" begin="-9.35s" repeatCount="indefinite" path="M 284.63,228.00 A 69.63,69.63 0.00 0 1 145.37,228.00 A 69.63,69.63 0.00 0 1 284.63,228.00"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.71">*<animateMotion dur="13.22s" begin="-9.10s" repeatCount="indefinite" path="M 281.63,228.00 A 66.63,66.63 0.00 0 1 148.37,228.00 A 66.63,66.63 0.00 0 1 281.63,228.00"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.87">#<animateMotion dur="12.70s" begin="-8.96s" repeatCount="indefinite" path="M 279.29,228.00 A 64.29,64.29 0.00 0 1 150.71,228.00 A 64.29,64.29 0.00 0 1 279.29,228.00"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.95">#<animateMotion dur="12.35s" begin="-8.92s" repeatCount="indefinite" path="M 277.67,228.00 A 62.67,62.67 0.00 0 1 152.33,228.00 A 62.67,62.67 0.00 0 1 277.67,228.00"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.96">@<animateMotion dur="12.17s" begin="-9.01s" repeatCount="indefinite" path="M 276.85,228.00 A 61.85,61.85 0.00 0 1 153.15,228.00 A 61.85,61.85 0.00 0 1 276.85,228.00"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.96">@<animateMotion dur="12.17s" begin="-9.24s" repeatCount="indefinite" path="M 276.85,228.00 A 61.85,61.85 0.00 0 1 153.15,228.00 A 61.85,61.85 0.00 0 1 276.85,228.00"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.95">#<animateMotion dur="12.35s" begin="-9.60s" repeatCount="indefinite" path="M 277.67,228.00 A 62.67,62.67 0.00 0 1 152.33,228.00 A 62.67,62.67 0.00 0 1 277.67,228.00"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.87">#<animateMotion dur="12.70s" begin="-10.10s" repeatCount="indefinite" path="M 279.29,228.00 A 64.29,64.29 0.00 0 1 150.71,228.00 A 64.29,64.29 0.00 0 1 279.29,228.00"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.71">*<animateMotion dur="13.22s" begin="-10.72s" repeatCount="indefinite" path="M 281.63,228.00 A 66.63,66.63 0.00 0 1 148.37,228.00 A 66.63,66.63 0.00 0 1 281.63,228.00"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.44">:<animateMotion dur="34.36s" begin="-26.82s" repeatCount="indefinite" path="M 408.98,273.42 A 199.22,73.71 13.18 0 1 21.02,182.58 A 199.22,73.71 13.18 0 1 408.98,273.42"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.50">·<animateMotion dur="24.91s" begin="-14.14s" repeatCount="indefinite" path="M 357.88,261.46 A 146.75,54.30 13.18 0 1 72.12,194.54 A 146.75,54.30 13.18 0 1 357.88,261.46"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.60">+<animateMotion dur="23.41s" begin="-13.65s" repeatCount="indefinite" path="M 349.73,259.55 A 138.37,51.20 13.18 0 1 80.27,196.45 A 138.37,51.20 13.18 0 1 349.73,259.55"/>
+<animate attributeName="opacity" values="0.60;0.60;0;0;0.60;0.60" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="23.41s" begin="-13.65s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.58">·<animateMotion dur="22.75s" begin="-13.47s" repeatCount="indefinite" path="M 346.20,258.72 A 134.74,49.86 13.18 0 1 83.80,197.28 A 134.74,49.86 13.18 0 1 346.20,258.72"/>
+<animate attributeName="opacity" values="0.58;0.58;0;0;0.58;0.58" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="22.75s" begin="-13.47s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.53">·<animateMotion dur="22.18s" begin="-13.33s" repeatCount="indefinite" path="M 343.07,257.99 A 131.53,48.67 13.18 0 1 86.93,198.01 A 131.53,48.67 13.18 0 1 343.07,257.99"/>
+<animate attributeName="opacity" values="0.53;0.53;0;0;0.53;0.53" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="22.18s" begin="-13.33s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.51">·<animateMotion dur="21.27s" begin="-13.20s" repeatCount="indefinite" path="M 338.16,256.84 A 126.49,46.80 13.18 0 1 91.84,199.16 A 126.49,46.80 13.18 0 1 338.16,256.84"/>
+<animate attributeName="opacity" values="0.51;0.51;0;0;0.51;0.51" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="21.27s" begin="-13.20s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.53">·<animateMotion dur="20.95s" begin="-13.21s" repeatCount="indefinite" path="M 336.42,256.43 A 124.71,46.14 13.18 0 1 93.58,199.57 A 124.71,46.14 13.18 0 1 336.42,256.43"/>
+<animate attributeName="opacity" values="0.53;0.53;0;0;0.53;0.53" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="20.95s" begin="-13.21s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.80">o<animateMotion dur="12.95s" begin="-8.38s" repeatCount="indefinite" path="M 280.40,228.00 A 65.40,65.40 0.00 0 1 149.60,228.00 A 65.40,65.40 0.00 0 1 280.40,228.00"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.96">@<animateMotion dur="12.06s" begin="-7.99s" repeatCount="indefinite" path="M 276.36,228.00 A 61.36,61.36 0.00 0 1 153.64,228.00 A 61.36,61.36 0.00 0 1 276.36,228.00"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.88">#<animateMotion dur="11.31s" begin="-7.68s" repeatCount="indefinite" path="M 272.93,228.00 A 57.93,57.93 0.00 0 1 157.07,228.00 A 57.93,57.93 0.00 0 1 272.93,228.00"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.71">*<animateMotion dur="21.87s" begin="-15.61s" repeatCount="indefinite" path="M 341.42,257.60 A 129.84,48.04 13.18 0 1 88.58,198.40 A 129.84,48.04 13.18 0 1 341.42,257.60"/>
+<animate attributeName="opacity" values="0.71;0.71;0;0;0.71;0.71" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="21.87s" begin="-15.61s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.74">*<animateMotion dur="22.40s" begin="-16.20s" repeatCount="indefinite" path="M 344.29,258.27 A 132.78,49.13 13.18 0 1 85.71,197.73 A 132.78,49.13 13.18 0 1 344.29,258.27"/>
+<animate attributeName="opacity" values="0.74;0.74;0;0;0.74;0.74" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="22.40s" begin="-16.20s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.64">+<animateMotion dur="23.01s" begin="-16.84s" repeatCount="indefinite" path="M 347.58,259.04 A 136.17,50.38 13.18 0 1 82.42,196.96 A 136.17,50.38 13.18 0 1 347.58,259.04"/>
+<animate attributeName="opacity" values="0.64;0.64;0;0;0.64;0.64" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="23.01s" begin="-16.84s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.51">·<animateMotion dur="10.08s" begin="-7.67s" repeatCount="indefinite" path="M 267.37,228.00 A 52.37,52.37 0.00 0 1 162.63,228.00 A 52.37,52.37 0.00 0 1 267.37,228.00"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.70">*<animateMotion dur="10.71s" begin="-8.59s" repeatCount="indefinite" path="M 270.22,228.00 A 55.22,55.22 0.00 0 1 159.78,228.00 A 55.22,55.22 0.00 0 1 270.22,228.00"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.88">#<animateMotion dur="11.31s" begin="-9.28s" repeatCount="indefinite" path="M 272.93,228.00 A 57.93,57.93 0.00 0 1 157.07,228.00 A 57.93,57.93 0.00 0 1 272.93,228.00"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.96">@<animateMotion dur="12.06s" begin="-10.10s" repeatCount="indefinite" path="M 276.36,228.00 A 61.36,61.36 0.00 0 1 153.64,228.00 A 61.36,61.36 0.00 0 1 276.36,228.00"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.80">o<animateMotion dur="12.95s" begin="-11.04s" repeatCount="indefinite" path="M 280.40,228.00 A 65.40,65.40 0.00 0 1 149.60,228.00 A 65.40,65.40 0.00 0 1 280.40,228.00"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.41">:<animateMotion dur="31.12s" begin="-24.65s" repeatCount="indefinite" path="M 391.44,269.31 A 181.22,67.05 13.18 0 1 38.56,186.69 A 181.22,67.05 13.18 0 1 391.44,269.31"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.49">·<animateMotion dur="27.37s" begin="-14.17s" repeatCount="indefinite" path="M 371.19,264.57 A 160.41,59.35 13.18 0 1 58.81,191.43 A 160.41,59.35 13.18 0 1 371.19,264.57"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.53">·<animateMotion dur="26.23s" begin="-13.72s" repeatCount="indefinite" path="M 365.01,263.12 A 154.07,57.00 13.18 0 1 64.99,192.88 A 154.07,57.00 13.18 0 1 365.01,263.12"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.80">o<animateMotion dur="20.26s" begin="-11.47s" repeatCount="indefinite" path="M 332.71,255.56 A 120.90,44.73 13.18 0 1 97.29,200.44 A 120.90,44.73 13.18 0 1 332.71,255.56"/>
+<animate attributeName="opacity" values="0.80;0.80;0;0;0.80;0.80" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="20.26s" begin="-11.47s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.96">@<animateMotion dur="19.47s" begin="-11.20s" repeatCount="indefinite" path="M 328.43,254.56 A 116.50,43.10 13.18 0 1 101.57,201.44 A 116.50,43.10 13.18 0 1 328.43,254.56"/>
+<animate attributeName="opacity" values="0.96;0.96;0;0;0.96;0.96" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="19.47s" begin="-11.20s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.96">@<animateMotion dur="18.75s" begin="-10.98s" repeatCount="indefinite" path="M 324.56,253.65 A 112.53,41.63 13.18 0 1 105.44,202.35 A 112.53,41.63 13.18 0 1 324.56,253.65"/>
+<animate attributeName="opacity" values="0.96;0.96;0;0;0.96;0.96" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="18.75s" begin="-10.98s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.84">o<animateMotion dur="18.13s" begin="-10.80s" repeatCount="indefinite" path="M 321.16,252.86 A 109.03,40.34 13.18 0 1 108.84,203.14 A 109.03,40.34 13.18 0 1 321.16,252.86"/>
+<animate attributeName="opacity" values="0.84;0.84;0;0;0.84;0.84" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="18.13s" begin="-10.80s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.70">*<animateMotion dur="17.59s" begin="-10.68s" repeatCount="indefinite" path="M 318.28,252.18 A 106.07,39.25 13.18 0 1 111.72,203.82 A 106.07,39.25 13.18 0 1 318.28,252.18"/>
+<animate attributeName="opacity" values="0.70;0.70;0;0;0.70;0.70" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="17.59s" begin="-10.68s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.55">·<animateMotion dur="16.84s" begin="-10.64s" repeatCount="indefinite" path="M 314.21,251.23 A 101.90,37.70 13.18 0 1 115.79,204.77 A 101.90,37.70 13.18 0 1 314.21,251.23"/>
+<animate attributeName="opacity" values="0.55;0.55;0;0;0.55;0.55" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="16.84s" begin="-10.64s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.93">#<animateMotion dur="12.45s" begin="-7.70s" repeatCount="indefinite" path="M 278.15,228.00 A 63.15,63.15 0.00 0 1 151.85,228.00 A 63.15,63.15 0.00 0 1 278.15,228.00"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.89">#<animateMotion dur="11.34s" begin="-7.16s" repeatCount="indefinite" path="M 273.09,228.00 A 58.09,58.09 0.00 0 1 156.91,228.00 A 58.09,58.09 0.00 0 1 273.09,228.00"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.60">+<animateMotion dur="16.75s" begin="-11.45s" repeatCount="indefinite" path="M 313.70,251.11 A 101.37,37.51 13.18 0 1 116.30,204.89 A 101.37,37.51 13.18 0 1 313.70,251.11"/>
+<animate attributeName="opacity" values="0.60;0.60;0;0;0.60;0.60" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="16.75s" begin="-11.45s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.66">+<animateMotion dur="22.63s" begin="-17.56s" repeatCount="indefinite" path="M 345.54,258.57 A 134.07,49.61 13.18 0 1 84.46,197.43 A 134.07,49.61 13.18 0 1 345.54,258.57"/>
+<animate attributeName="opacity" values="0.66;0.66;0;0;0.66;0.66" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="22.63s" begin="-17.56s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.89">#<animateMotion dur="11.34s" begin="-9.85s" repeatCount="indefinite" path="M 273.09,228.00 A 58.09,58.09 0.00 0 1 156.91,228.00 A 58.09,58.09 0.00 0 1 273.09,228.00"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.93">#<animateMotion dur="12.45s" begin="-10.98s" repeatCount="indefinite" path="M 278.15,228.00 A 63.15,63.15 0.00 0 1 151.85,228.00 A 63.15,63.15 0.00 0 1 278.15,228.00"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.53">·<animateMotion dur="25.56s" begin="-12.70s" repeatCount="indefinite" path="M 361.36,262.27 A 150.32,55.62 13.18 0 1 68.64,193.73 A 150.32,55.62 13.18 0 1 361.36,262.27"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.54">·<animateMotion dur="24.30s" begin="-12.19s" repeatCount="indefinite" path="M 354.57,260.68 A 143.34,53.04 13.18 0 1 75.43,195.32 A 143.34,53.04 13.18 0 1 354.57,260.68"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.55">·<animateMotion dur="23.07s" begin="-11.70s" repeatCount="indefinite" path="M 347.91,259.12 A 136.50,50.51 13.18 0 1 82.09,196.88 A 136.50,50.51 13.18 0 1 347.91,259.12"/>
+<animate attributeName="opacity" values="0.55;0.55;0;0;0.55;0.55" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="23.07s" begin="-11.70s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.48">:<animateMotion dur="21.87s" begin="-11.21s" repeatCount="indefinite" path="M 341.41,257.60 A 129.83,48.04 13.18 0 1 88.59,198.40 A 129.83,48.04 13.18 0 1 341.41,257.60"/>
+<animate attributeName="opacity" values="0.48;0.48;0;0;0.48;0.48" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="21.87s" begin="-11.21s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.70">*<animateMotion dur="20.70s" begin="-10.75s" repeatCount="indefinite" path="M 335.09,256.12 A 123.34,45.64 13.18 0 1 94.91,199.88 A 123.34,45.64 13.18 0 1 335.09,256.12"/>
+<animate attributeName="opacity" values="0.70;0.70;0;0;0.70;0.70" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="20.70s" begin="-10.75s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.96">@<animateMotion dur="19.57s" begin="-10.30s" repeatCount="indefinite" path="M 328.99,254.69 A 117.07,43.32 13.18 0 1 101.01,201.31 A 117.07,43.32 13.18 0 1 328.99,254.69"/>
+<animate attributeName="opacity" values="0.96;0.96;0;0;0.96;0.96" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="19.57s" begin="-10.30s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.88">#<animateMotion dur="18.49s" begin="-9.88s" repeatCount="indefinite" path="M 323.14,253.32 A 111.07,41.09 13.18 0 1 106.86,202.68 A 111.07,41.09 13.18 0 1 323.14,253.32"/>
+<animate attributeName="opacity" values="0.88;0.88;0;0;0.88;0.88" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="18.49s" begin="-9.88s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.59">+<animateMotion dur="17.46s" begin="-9.48s" repeatCount="indefinite" path="M 317.58,252.02 A 105.36,38.98 13.18 0 1 112.42,203.98 A 105.36,38.98 13.18 0 1 317.58,252.02"/>
+<animate attributeName="opacity" values="0.59;0.59;0;0;0.59;0.59" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="17.46s" begin="-9.48s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.53">·<animateMotion dur="16.50s" begin="-9.12s" repeatCount="indefinite" path="M 312.37,250.80 A 100.01,37.00 13.18 0 1 117.63,205.20 A 100.01,37.00 13.18 0 1 312.37,250.80"/>
+<animate attributeName="opacity" values="0.53;0.53;0;0;0.53;0.53" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="16.50s" begin="-9.12s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.67">+<animateMotion dur="14.81s" begin="-8.52s" repeatCount="indefinite" path="M 303.22,248.66 A 90.61,33.52 13.18 0 1 126.78,207.34 A 90.61,33.52 13.18 0 1 303.22,248.66"/>
+<animate attributeName="opacity" values="0.67;0.67;0;0;0.67;0.67" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="14.81s" begin="-8.52s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.61">+<animateMotion dur="14.11s" begin="-8.30s" repeatCount="indefinite" path="M 299.42,247.77 A 86.70,32.08 13.18 0 1 130.58,208.23 A 86.70,32.08 13.18 0 1 299.42,247.77"/>
+<animate attributeName="opacity" values="0.61;0.61;0;0;0.61;0.61" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="14.11s" begin="-8.30s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.93">#<animateMotion dur="12.44s" begin="-7.32s" repeatCount="indefinite" path="M 278.10,228.00 A 63.10,63.10 0.00 0 1 151.90,228.00 A 63.10,63.10 0.00 0 1 278.10,228.00"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.84">o<animateMotion dur="11.13s" begin="-6.67s" repeatCount="indefinite" path="M 272.14,228.00 A 57.14,57.14 0.00 0 1 157.86,228.00 A 57.14,57.14 0.00 0 1 272.14,228.00"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.84">o<animateMotion dur="11.13s" begin="-10.03s" repeatCount="indefinite" path="M 272.14,228.00 A 57.14,57.14 0.00 0 1 157.86,228.00 A 57.14,57.14 0.00 0 1 272.14,228.00"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.93">#<animateMotion dur="12.44s" begin="-11.34s" repeatCount="indefinite" path="M 278.10,228.00 A 63.10,63.10 0.00 0 1 151.90,228.00 A 63.10,63.10 0.00 0 1 278.10,228.00"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.52">·<animateMotion dur="26.58s" begin="-21.98s" repeatCount="indefinite" path="M 366.91,263.57 A 156.02,57.73 13.18 0 1 63.09,192.43 A 156.02,57.73 13.18 0 1 366.91,263.57"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.45">:<animateMotion dur="27.88s" begin="-23.16s" repeatCount="indefinite" path="M 373.91,265.21 A 163.21,60.39 13.18 0 1 56.09,190.79 A 163.21,60.39 13.18 0 1 373.91,265.21"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.51">·<animateMotion dur="21.55s" begin="-10.39s" repeatCount="indefinite" path="M 339.71,257.20 A 128.08,47.39 13.18 0 1 90.29,198.80 A 128.08,47.39 13.18 0 1 339.71,257.20"/>
+<animate attributeName="opacity" values="0.51;0.51;0;0;0.51;0.51" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="21.55s" begin="-10.39s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.85">o<animateMotion dur="20.23s" begin="-9.84s" repeatCount="indefinite" path="M 332.53,255.52 A 120.71,44.66 13.18 0 1 97.47,200.48 A 120.71,44.66 13.18 0 1 332.53,255.52"/>
+<animate attributeName="opacity" values="0.85;0.85;0;0;0.85;0.85" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="20.23s" begin="-9.84s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.96">@<animateMotion dur="18.92s" begin="-9.31s" repeatCount="indefinite" path="M 325.48,253.87 A 113.47,41.98 13.18 0 1 104.52,202.13 A 113.47,41.98 13.18 0 1 325.48,253.87"/>
+<animate attributeName="opacity" values="0.96;0.96;0;0;0.96;0.96" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="18.92s" begin="-9.31s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.62">+<animateMotion dur="17.65s" begin="-8.79s" repeatCount="indefinite" path="M 318.57,252.25 A 106.37,39.36 13.18 0 1 111.43,203.75 A 106.37,39.36 13.18 0 1 318.57,252.25"/>
+<animate attributeName="opacity" values="0.62;0.62;0;0;0.62;0.62" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="17.65s" begin="-8.79s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.55">·<animateMotion dur="16.40s" begin="-8.28s" repeatCount="indefinite" path="M 311.82,250.67 A 99.44,36.79 13.18 0 1 118.18,205.33 A 99.44,36.79 13.18 0 1 311.82,250.67"/>
+<animate attributeName="opacity" values="0.55;0.55;0;0;0.55;0.55" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="16.40s" begin="-8.28s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.68">*<animateMotion dur="15.19s" begin="-7.79s" repeatCount="indefinite" path="M 305.29,249.14 A 92.73,34.31 13.18 0 1 124.71,206.86 A 92.73,34.31 13.18 0 1 305.29,249.14"/>
+<animate attributeName="opacity" values="0.68;0.68;0;0;0.68;0.68" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="15.19s" begin="-7.79s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.92">#<animateMotion dur="11.46s" begin="-6.49s" repeatCount="indefinite" path="M 273.65,228.00 A 58.65,58.65 0.00 0 1 156.35,228.00 A 58.65,58.65 0.00 0 1 273.65,228.00"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.78">o<animateMotion dur="16.40s" begin="-13.38s" repeatCount="indefinite" path="M 311.84,250.67 A 99.46,36.80 13.18 0 1 118.16,205.33 A 99.46,36.80 13.18 0 1 311.84,250.67"/>
+<animate attributeName="opacity" values="0.78;0.78;0;0;0.78;0.78" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="16.40s" begin="-13.38s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.92">#<animateMotion dur="11.46s" begin="-10.70s" repeatCount="indefinite" path="M 273.65,228.00 A 58.65,58.65 0.00 0 1 156.35,228.00 A 58.65,58.65 0.00 0 1 273.65,228.00"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.81">o<animateMotion dur="12.92s" begin="-12.15s" repeatCount="indefinite" path="M 280.25,228.00 A 65.25,65.25 0.00 0 1 149.75,228.00 A 65.25,65.25 0.00 0 1 280.25,228.00"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.74">*<animateMotion dur="20.23s" begin="-16.87s" repeatCount="indefinite" path="M 332.55,255.52 A 120.73,44.67 13.18 0 1 97.45,200.48 A 120.73,44.67 13.18 0 1 332.55,255.52"/>
+<animate attributeName="opacity" values="0.74;0.74;0;0;0.74;0.74" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="20.23s" begin="-16.87s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.82">o<animateMotion dur="21.56s" begin="-18.08s" repeatCount="indefinite" path="M 339.72,257.20 A 128.10,47.40 13.18 0 1 90.28,198.80 A 128.10,47.40 13.18 0 1 339.72,257.20"/>
+<animate attributeName="opacity" values="0.82;0.82;0;0;0.82;0.82" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="21.56s" begin="-18.08s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.51">·<animateMotion dur="27.02s" begin="-23.05s" repeatCount="indefinite" path="M 369.25,264.12 A 158.42,58.62 13.18 0 1 60.75,191.88 A 158.42,58.62 13.18 0 1 369.25,264.12"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.53">·<animateMotion dur="26.44s" begin="-11.76s" repeatCount="indefinite" path="M 366.14,263.39 A 155.22,57.43 13.18 0 1 63.86,192.61 A 155.22,57.43 13.18 0 1 366.14,263.39"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.49">:<animateMotion dur="22.12s" begin="-9.98s" repeatCount="indefinite" path="M 342.74,257.91 A 131.20,48.54 13.18 0 1 87.26,198.09 A 131.20,48.54 13.18 0 1 342.74,257.91"/>
+<animate attributeName="opacity" values="0.49;0.49;0;0;0.49;0.49" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="22.12s" begin="-9.98s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.96">@<animateMotion dur="19.26s" begin="-8.80s" repeatCount="indefinite" path="M 327.30,254.29 A 115.34,42.68 13.18 0 1 102.70,201.71 A 115.34,42.68 13.18 0 1 327.30,254.29"/>
+<animate attributeName="opacity" values="0.96;0.96;0;0;0.96;0.96" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="19.26s" begin="-8.80s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.69">*<animateMotion dur="17.85s" begin="-8.22s" repeatCount="indefinite" path="M 319.65,252.50 A 107.48,39.77 13.18 0 1 110.35,203.50 A 107.48,39.77 13.18 0 1 319.65,252.50"/>
+<animate attributeName="opacity" values="0.69;0.69;0;0;0.69;0.69" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="17.85s" begin="-8.22s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.68">*<animateMotion dur="15.05s" begin="-7.07s" repeatCount="indefinite" path="M 304.54,248.97 A 91.96,34.03 13.18 0 1 125.46,207.03 A 91.96,34.03 13.18 0 1 304.54,248.97"/>
+<animate attributeName="opacity" values="0.68;0.68;0;0;0.68;0.68" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="15.05s" begin="-7.07s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.52">·<animateMotion dur="13.83s" begin="-7.37s" repeatCount="indefinite" path="M 284.40,228.00 A 69.40,69.40 0.00 0 1 145.60,228.00 A 69.40,69.40 0.00 0 1 284.40,228.00"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.95">#<animateMotion dur="12.29s" begin="-6.60s" repeatCount="indefinite" path="M 277.42,228.00 A 62.42,62.42 0.00 0 1 152.58,228.00 A 62.42,62.42 0.00 0 1 277.42,228.00"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.72">*<animateMotion dur="10.77s" begin="-5.83s" repeatCount="indefinite" path="M 270.49,228.00 A 55.49,55.49 0.00 0 1 159.51,228.00 A 55.49,55.49 0.00 0 1 270.49,228.00"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.72">*<animateMotion dur="10.77s" begin="-10.32s" repeatCount="indefinite" path="M 270.49,228.00 A 55.49,55.49 0.00 0 1 159.51,228.00 A 55.49,55.49 0.00 0 1 270.49,228.00"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.95">#<animateMotion dur="12.29s" begin="-11.84s" repeatCount="indefinite" path="M 277.42,228.00 A 62.42,62.42 0.00 0 1 152.58,228.00 A 62.42,62.42 0.00 0 1 277.42,228.00"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.90">#<animateMotion dur="16.72s" begin="-14.33s" repeatCount="indefinite" path="M 313.58,251.08 A 101.25,37.46 13.18 0 1 116.42,204.92 A 101.25,37.46 13.18 0 1 313.58,251.08"/>
+<animate attributeName="opacity" values="0.90;0.90;0;0;0.90;0.90" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="16.72s" begin="-14.33s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.69">*<animateMotion dur="18.13s" begin="-15.60s" repeatCount="indefinite" path="M 321.19,252.86 A 109.06,40.35 13.18 0 1 108.81,203.14 A 109.06,40.35 13.18 0 1 321.19,252.86"/>
+<animate attributeName="opacity" values="0.69;0.69;0;0;0.69;0.69" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="18.13s" begin="-15.60s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.64">+<animateMotion dur="19.55s" begin="-16.89s" repeatCount="indefinite" path="M 328.85,254.66 A 116.93,43.26 13.18 0 1 101.15,201.34 A 116.93,43.26 13.18 0 1 328.85,254.66"/>
+<animate attributeName="opacity" values="0.64;0.64;0;0;0.64;0.64" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="19.55s" begin="-16.89s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.90">#<animateMotion dur="20.97s" begin="-18.18s" repeatCount="indefinite" path="M 336.56,256.46 A 124.85,46.19 13.18 0 1 93.44,199.54 A 124.85,46.19 13.18 0 1 336.56,256.46"/>
+<animate attributeName="opacity" values="0.90;0.90;0;0;0.90;0.90" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="20.97s" begin="-18.18s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.54">·<animateMotion dur="22.40s" begin="-19.49s" repeatCount="indefinite" path="M 344.31,258.28 A 132.80,49.14 13.18 0 1 85.69,197.72 A 132.80,49.14 13.18 0 1 344.31,258.28"/>
+<animate attributeName="opacity" values="0.54;0.54;0;0;0.54;0.54" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="22.40s" begin="-19.49s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.52">·<animateMotion dur="26.73s" begin="-23.42s" repeatCount="indefinite" path="M 367.72,263.76 A 156.85,58.03 13.18 0 1 62.28,192.24 A 156.85,58.03 13.18 0 1 367.72,263.76"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.45">:<animateMotion dur="27.93s" begin="-11.76s" repeatCount="indefinite" path="M 374.20,265.27 A 163.50,60.50 13.18 0 1 55.80,190.73 A 163.50,60.50 13.18 0 1 374.20,265.27"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.53">·<animateMotion dur="26.45s" begin="-11.15s" repeatCount="indefinite" path="M 366.19,263.40 A 155.28,57.45 13.18 0 1 63.81,192.60 A 155.28,57.45 13.18 0 1 366.19,263.40"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.50">·<animateMotion dur="24.97s" begin="-10.55s" repeatCount="indefinite" path="M 358.19,261.53 A 147.07,54.41 13.18 0 1 71.81,194.47 A 147.07,54.41 13.18 0 1 358.19,261.53"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.59">+<animateMotion dur="23.49s" begin="-9.94s" repeatCount="indefinite" path="M 350.20,259.66 A 138.85,51.38 13.18 0 1 79.80,196.34 A 138.85,51.38 13.18 0 1 350.20,259.66"/>
+<animate attributeName="opacity" values="0.59;0.59;0;0;0.59;0.59" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="23.49s" begin="-9.94s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.49">·<animateMotion dur="22.02s" begin="-9.33s" repeatCount="indefinite" path="M 342.20,257.78 A 130.64,48.34 13.18 0 1 87.80,198.22 A 130.64,48.34 13.18 0 1 342.20,257.78"/>
+<animate attributeName="opacity" values="0.49;0.49;0;0;0.49;0.49" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="22.02s" begin="-9.33s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.70">*<animateMotion dur="20.54s" begin="-8.72s" repeatCount="indefinite" path="M 334.21,255.91 A 122.44,45.30 13.18 0 1 95.79,200.09 A 122.44,45.30 13.18 0 1 334.21,255.91"/>
+<animate attributeName="opacity" values="0.70;0.70;0;0;0.70;0.70" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="20.54s" begin="-8.72s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.96">@<animateMotion dur="19.06s" begin="-8.12s" repeatCount="indefinite" path="M 326.23,254.04 A 114.23,42.27 13.18 0 1 103.77,201.96 A 114.23,42.27 13.18 0 1 326.23,254.04"/>
+<animate attributeName="opacity" values="0.96;0.96;0;0;0.96;0.96" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="19.06s" begin="-8.12s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.65">+<animateMotion dur="17.59s" begin="-7.51s" repeatCount="indefinite" path="M 318.25,252.17 A 106.04,39.23 13.18 0 1 111.75,203.83 A 106.04,39.23 13.18 0 1 318.25,252.17"/>
+<animate attributeName="opacity" values="0.65;0.65;0;0;0.65;0.65" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="17.59s" begin="-7.51s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.55">·<animateMotion dur="16.11s" begin="-6.90s" repeatCount="indefinite" path="M 310.27,250.31 A 97.85,36.20 13.18 0 1 119.73,205.69 A 97.85,36.20 13.18 0 1 310.27,250.31"/>
+<animate attributeName="opacity" values="0.55;0.55;0;0;0.55;0.55" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="16.11s" begin="-6.90s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.66">+<animateMotion dur="14.64s" begin="-6.30s" repeatCount="indefinite" path="M 302.31,248.44 A 89.67,33.18 13.18 0 1 127.69,207.56 A 89.67,33.18 13.18 0 1 302.31,248.44"/>
+<animate attributeName="opacity" values="0.66;0.66;0;0;0.66;0.66" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="14.64s" begin="-6.30s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.45">:<animateMotion dur="13.17s" begin="-5.69s" repeatCount="indefinite" path="M 294.35,246.58 A 81.50,30.16 13.18 0 1 135.65,209.42 A 81.50,30.16 13.18 0 1 294.35,246.58"/>
+<animate attributeName="opacity" values="0.45;0.45;0;0;0.45;0.45" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="13.17s" begin="-5.69s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.96">@<animateMotion dur="11.97s" begin="-6.13s" repeatCount="indefinite" path="M 275.96,228.00 A 60.96,60.96 0.00 0 1 154.04,228.00 A 60.96,60.96 0.00 0 1 275.96,228.00"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.60">+<animateMotion dur="10.40s" begin="-10.26s" repeatCount="indefinite" path="M 268.83,228.00 A 53.83,53.83 0.00 0 1 161.17,228.00 A 53.83,53.83 0.00 0 1 268.83,228.00"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.96">@<animateMotion dur="11.97s" begin="-11.82s" repeatCount="indefinite" path="M 275.96,228.00 A 60.96,60.96 0.00 0 1 154.04,228.00 A 60.96,60.96 0.00 0 1 275.96,228.00"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.89">#<animateMotion dur="16.70s" begin="-14.91s" repeatCount="indefinite" path="M 313.47,251.05 A 101.13,37.42 13.18 0 1 116.53,204.95 A 101.13,37.42 13.18 0 1 313.47,251.05"/>
+<animate attributeName="opacity" values="0.89;0.89;0;0;0.89;0.89" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="16.70s" begin="-14.91s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.62">+<animateMotion dur="18.18s" begin="-16.25s" repeatCount="indefinite" path="M 321.44,252.92 A 109.32,40.45 13.18 0 1 108.56,203.08 A 109.32,40.45 13.18 0 1 321.44,252.92"/>
+<animate attributeName="opacity" values="0.62;0.62;0;0;0.62;0.62" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="18.18s" begin="-16.25s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.73">*<animateMotion dur="19.65s" begin="-17.59s" repeatCount="indefinite" path="M 329.42,254.79 A 117.52,43.48 13.18 0 1 100.58,201.21 A 117.52,43.48 13.18 0 1 329.42,254.79"/>
+<animate attributeName="opacity" values="0.73;0.73;0;0;0.73;0.73" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="19.65s" begin="-17.59s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.86">#<animateMotion dur="21.13s" begin="-18.93s" repeatCount="indefinite" path="M 337.41,256.66 A 125.72,46.52 13.18 0 1 92.59,199.34 A 125.72,46.52 13.18 0 1 337.41,256.66"/>
+<animate attributeName="opacity" values="0.86;0.86;0;0;0.86;0.86" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="21.13s" begin="-18.93s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.51">·<animateMotion dur="27.04s" begin="-24.31s" repeatCount="indefinite" path="M 369.40,264.15 A 158.57,58.67 13.18 0 1 60.60,191.85 A 158.57,58.67 13.18 0 1 369.40,264.15"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.41">:<animateMotion dur="28.52s" begin="-25.66s" repeatCount="indefinite" path="M 377.40,266.03 A 166.79,61.71 13.18 0 1 52.60,189.97 A 166.79,61.71 13.18 0 1 377.40,266.03"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.53">·<animateMotion dur="25.56s" begin="-10.18s" repeatCount="indefinite" path="M 361.40,262.28 A 150.36,55.63 13.18 0 1 68.60,193.72 A 150.36,55.63 13.18 0 1 361.40,262.28"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.55">·<animateMotion dur="24.09s" begin="-9.58s" repeatCount="indefinite" path="M 353.40,260.41 A 142.14,52.59 13.18 0 1 76.60,195.59 A 142.14,52.59 13.18 0 1 353.40,260.41"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.53">·<animateMotion dur="21.13s" begin="-8.37s" repeatCount="indefinite" path="M 337.41,256.66 A 125.72,46.52 13.18 0 1 92.59,199.34 A 125.72,46.52 13.18 0 1 337.41,256.66"/>
+<animate attributeName="opacity" values="0.53;0.53;0;0;0.53;0.53" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="21.13s" begin="-8.37s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.92">#<animateMotion dur="19.65s" begin="-7.76s" repeatCount="indefinite" path="M 329.42,254.79 A 117.52,43.48 13.18 0 1 100.58,201.21 A 117.52,43.48 13.18 0 1 329.42,254.79"/>
+<animate attributeName="opacity" values="0.92;0.92;0;0;0.92;0.92" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="19.65s" begin="-7.76s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.87">#<animateMotion dur="18.18s" begin="-7.16s" repeatCount="indefinite" path="M 321.44,252.92 A 109.32,40.45 13.18 0 1 108.56,203.08 A 109.32,40.45 13.18 0 1 321.44,252.92"/>
+<animate attributeName="opacity" values="0.87;0.87;0;0;0.87;0.87" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="18.18s" begin="-7.16s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.61">+<animateMotion dur="13.54s" begin="-6.62s" repeatCount="indefinite" path="M 283.09,228.00 A 68.09,68.09 0.00 0 1 146.91,228.00 A 68.09,68.09 0.00 0 1 283.09,228.00"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.96">@<animateMotion dur="11.97s" begin="-5.84s" repeatCount="indefinite" path="M 275.96,228.00 A 60.96,60.96 0.00 0 1 154.04,228.00 A 60.96,60.96 0.00 0 1 275.96,228.00"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.60">+<animateMotion dur="10.40s" begin="-0.15s" repeatCount="indefinite" path="M 268.83,228.00 A 53.83,53.83 0.00 0 1 161.17,228.00 A 53.83,53.83 0.00 0 1 268.83,228.00"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.61">+<animateMotion dur="13.54s" begin="-0.15s" repeatCount="indefinite" path="M 283.09,228.00 A 68.09,68.09 0.00 0 1 146.91,228.00 A 68.09,68.09 0.00 0 1 283.09,228.00"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.46">:<animateMotion dur="13.17s" begin="-12.28s" repeatCount="indefinite" path="M 294.35,246.58 A 81.50,30.16 13.18 0 1 135.65,209.42 A 81.50,30.16 13.18 0 1 294.35,246.58"/>
+<animate attributeName="opacity" values="0.46;0.46;0;0;0.46;0.46" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="13.17s" begin="-12.28s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.82">o<animateMotion dur="16.11s" begin="-14.96s" repeatCount="indefinite" path="M 310.27,250.31 A 97.85,36.20 13.18 0 1 119.73,205.69 A 97.85,36.20 13.18 0 1 310.27,250.31"/>
+<animate attributeName="opacity" values="0.82;0.82;0;0;0.82;0.82" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="16.11s" begin="-14.96s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.72">*<animateMotion dur="17.59s" begin="-16.30s" repeatCount="indefinite" path="M 318.25,252.17 A 106.04,39.23 13.18 0 1 111.75,203.83 A 106.04,39.23 13.18 0 1 318.25,252.17"/>
+<animate attributeName="opacity" values="0.72;0.72;0;0;0.72;0.72" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="17.59s" begin="-16.30s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.62">+<animateMotion dur="19.06s" begin="-17.65s" repeatCount="indefinite" path="M 326.23,254.04 A 114.23,42.27 13.18 0 1 103.77,201.96 A 114.23,42.27 13.18 0 1 326.23,254.04"/>
+<animate attributeName="opacity" values="0.62;0.62;0;0;0.62;0.62" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="19.06s" begin="-17.65s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.93">#<animateMotion dur="20.54s" begin="-18.99s" repeatCount="indefinite" path="M 334.21,255.91 A 122.44,45.30 13.18 0 1 95.79,200.09 A 122.44,45.30 13.18 0 1 334.21,255.91"/>
+<animate attributeName="opacity" values="0.93;0.93;0;0;0.93;0.93" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="20.54s" begin="-18.99s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.57">·<animateMotion dur="22.02s" begin="-20.34s" repeatCount="indefinite" path="M 342.20,257.78 A 130.64,48.34 13.18 0 1 87.80,198.22 A 130.64,48.34 13.18 0 1 342.20,257.78"/>
+<animate attributeName="opacity" values="0.57;0.57;0;0;0.57;0.57" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="22.02s" begin="-20.34s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.45">:<animateMotion dur="27.93s" begin="-25.73s" repeatCount="indefinite" path="M 374.20,265.27 A 163.50,60.50 13.18 0 1 55.80,190.73 A 163.50,60.50 13.18 0 1 374.20,265.27"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.52">·<animateMotion dur="25.29s" begin="-9.46s" repeatCount="indefinite" path="M 359.89,261.92 A 148.81,55.06 13.18 0 1 70.11,194.08 A 148.81,55.06 13.18 0 1 359.89,261.92"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.58">·<animateMotion dur="23.84s" begin="-8.87s" repeatCount="indefinite" path="M 352.08,260.10 A 140.79,52.09 13.18 0 1 77.92,195.90 A 140.79,52.09 13.18 0 1 352.08,260.10"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.60">+<animateMotion dur="22.40s" begin="-8.28s" repeatCount="indefinite" path="M 344.31,258.28 A 132.80,49.14 13.18 0 1 85.69,197.72 A 132.80,49.14 13.18 0 1 344.31,258.28"/>
+<animate attributeName="opacity" values="0.60;0.60;0;0;0.60;0.60" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="22.40s" begin="-8.28s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.52">·<animateMotion dur="20.97s" begin="-7.70s" repeatCount="indefinite" path="M 336.56,256.46 A 124.85,46.19 13.18 0 1 93.44,199.54 A 124.85,46.19 13.18 0 1 336.56,256.46"/>
+<animate attributeName="opacity" values="0.52;0.52;0;0;0.52;0.52" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="20.97s" begin="-7.70s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.89">#<animateMotion dur="19.55s" begin="-7.12s" repeatCount="indefinite" path="M 328.85,254.66 A 116.93,43.26 13.18 0 1 101.15,201.34 A 116.93,43.26 13.18 0 1 328.85,254.66"/>
+<animate attributeName="opacity" values="0.89;0.89;0;0;0.89;0.89" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="19.55s" begin="-7.12s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.92">#<animateMotion dur="18.13s" begin="-6.54s" repeatCount="indefinite" path="M 321.19,252.86 A 109.06,40.35 13.18 0 1 108.81,203.14 A 109.06,40.35 13.18 0 1 321.19,252.86"/>
+<animate attributeName="opacity" values="0.92;0.92;0;0;0.92;0.92" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="18.13s" begin="-6.54s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.54">·<animateMotion dur="16.72s" begin="-5.97s" repeatCount="indefinite" path="M 313.58,251.08 A 101.25,37.46 13.18 0 1 116.42,204.92 A 101.25,37.46 13.18 0 1 313.58,251.08"/>
+<animate attributeName="opacity" values="0.54;0.54;0;0;0.54;0.54" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="16.72s" begin="-5.97s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.95">#<animateMotion dur="12.29s" begin="-5.70s" repeatCount="indefinite" path="M 277.42,228.00 A 62.42,62.42 0.00 0 1 152.58,228.00 A 62.42,62.42 0.00 0 1 277.42,228.00"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.72">*<animateMotion dur="10.77s" begin="-4.94s" repeatCount="indefinite" path="M 270.49,228.00 A 55.49,55.49 0.00 0 1 159.51,228.00 A 55.49,55.49 0.00 0 1 270.49,228.00"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.72">*<animateMotion dur="10.77s" begin="-0.45s" repeatCount="indefinite" path="M 270.49,228.00 A 55.49,55.49 0.00 0 1 159.51,228.00 A 55.49,55.49 0.00 0 1 270.49,228.00"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.95">#<animateMotion dur="12.29s" begin="-0.45s" repeatCount="indefinite" path="M 277.42,228.00 A 62.42,62.42 0.00 0 1 152.58,228.00 A 62.42,62.42 0.00 0 1 277.42,228.00"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.87">#<animateMotion dur="16.44s" begin="-15.86s" repeatCount="indefinite" path="M 312.06,250.73 A 99.68,36.88 13.18 0 1 117.94,205.27 A 99.68,36.88 13.18 0 1 312.06,250.73"/>
+<animate attributeName="opacity" values="0.87;0.87;0;0;0.87;0.87" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="16.44s" begin="-15.86s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.63">+<animateMotion dur="17.85s" begin="-17.14s" repeatCount="indefinite" path="M 319.65,252.50 A 107.48,39.77 13.18 0 1 110.35,203.50 A 107.48,39.77 13.18 0 1 319.65,252.50"/>
+<animate attributeName="opacity" values="0.63;0.63;0;0;0.63;0.63" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="17.85s" begin="-17.14s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.92">#<animateMotion dur="20.68s" begin="-19.73s" repeatCount="indefinite" path="M 335.00,256.10 A 123.25,45.60 13.18 0 1 95.00,199.90 A 123.25,45.60 13.18 0 1 335.00,256.10"/>
+<animate attributeName="opacity" values="0.92;0.92;0;0;0.92;0.92" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="20.68s" begin="-19.73s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.52">·<animateMotion dur="22.12s" begin="-21.04s" repeatCount="indefinite" path="M 342.74,257.91 A 131.20,48.54 13.18 0 1 87.26,198.09 A 131.20,48.54 13.18 0 1 342.74,257.91"/>
+<animate attributeName="opacity" values="0.52;0.52;0;0;0.52;0.52" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="22.12s" begin="-21.04s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.50">·<animateMotion dur="24.99s" begin="-23.66s" repeatCount="indefinite" path="M 358.31,261.56 A 147.19,54.46 13.18 0 1 71.69,194.44 A 147.19,54.46 13.18 0 1 358.31,261.56"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.53">·<animateMotion dur="26.44s" begin="-24.98s" repeatCount="indefinite" path="M 366.14,263.39 A 155.22,57.43 13.18 0 1 63.86,192.61 A 155.22,57.43 13.18 0 1 366.14,263.39"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.45">:<animateMotion dur="27.89s" begin="-26.30s" repeatCount="indefinite" path="M 373.98,265.22 A 163.28,60.41 13.18 0 1 56.02,190.78 A 163.28,60.41 13.18 0 1 373.98,265.22"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.53">·<animateMotion dur="25.63s" begin="-8.97s" repeatCount="indefinite" path="M 361.77,262.36 A 150.74,55.77 13.18 0 1 68.23,193.64 A 150.74,55.77 13.18 0 1 361.77,262.36"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.66">+<animateMotion dur="22.90s" begin="-7.85s" repeatCount="indefinite" path="M 346.99,258.91 A 135.56,50.16 13.18 0 1 83.01,197.09 A 135.56,50.16 13.18 0 1 346.99,258.91"/>
+<animate attributeName="opacity" values="0.66;0.66;0;0;0.66;0.66" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="22.90s" begin="-7.85s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.55">·<animateMotion dur="21.56s" begin="-7.30s" repeatCount="indefinite" path="M 339.72,257.20 A 128.10,47.40 13.18 0 1 90.28,198.80 A 128.10,47.40 13.18 0 1 339.72,257.20"/>
+<animate attributeName="opacity" values="0.55;0.55;0;0;0.55;0.55" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="21.56s" begin="-7.30s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.61">+<animateMotion dur="20.23s" begin="-6.75s" repeatCount="indefinite" path="M 332.55,255.52 A 120.73,44.67 13.18 0 1 97.45,200.48 A 120.73,44.67 13.18 0 1 332.55,255.52"/>
+<animate attributeName="opacity" values="0.61;0.61;0;0;0.61;0.61" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="20.23s" begin="-6.75s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.96">@<animateMotion dur="18.93s" begin="-6.22s" repeatCount="indefinite" path="M 325.50,253.87 A 113.49,41.99 13.18 0 1 104.50,202.13 A 113.49,41.99 13.18 0 1 325.50,253.87"/>
+<animate attributeName="opacity" values="0.96;0.96;0;0;0.96;0.96" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="18.93s" begin="-6.22s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.92">#<animateMotion dur="11.46s" begin="-4.97s" repeatCount="indefinite" path="M 273.65,228.00 A 58.65,58.65 0.00 0 1 156.35,228.00 A 58.65,58.65 0.00 0 1 273.65,228.00"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.53">·<animateMotion dur="16.40s" begin="-5.18s" repeatCount="indefinite" path="M 311.84,250.67 A 99.46,36.80 13.18 0 1 118.16,205.33 A 99.46,36.80 13.18 0 1 311.84,250.67"/>
+<animate attributeName="opacity" values="0.53;0.53;0;0;0.53;0.53" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="16.40s" begin="-5.18s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.92">#<animateMotion dur="11.46s" begin="-0.76s" repeatCount="indefinite" path="M 273.65,228.00 A 58.65,58.65 0.00 0 1 156.35,228.00 A 58.65,58.65 0.00 0 1 273.65,228.00"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.81">o<animateMotion dur="12.92s" begin="-0.77s" repeatCount="indefinite" path="M 280.25,228.00 A 65.25,65.25 0.00 0 1 149.75,228.00 A 65.25,65.25 0.00 0 1 280.25,228.00"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.42">:<animateMotion dur="12.00s" begin="-0.54s" repeatCount="indefinite" path="M 287.51,244.98 A 74.47,27.55 13.18 0 1 142.49,211.02 A 74.47,27.55 13.18 0 1 287.51,244.98"/>
+<animate attributeName="opacity" values="0.42;0.42;0;0;0.42;0.42" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="12.00s" begin="-0.54s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.58">·<animateMotion dur="15.19s" begin="-0.19s" repeatCount="indefinite" path="M 305.29,249.14 A 92.73,34.31 13.18 0 1 124.71,206.86 A 92.73,34.31 13.18 0 1 305.29,249.14"/>
+<animate attributeName="opacity" values="0.58;0.58;0;0;0.58;0.58" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="15.19s" begin="-0.19s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.86">#<animateMotion dur="16.40s" begin="-0.08s" repeatCount="indefinite" path="M 311.82,250.67 A 99.44,36.79 13.18 0 1 118.18,205.33 A 99.44,36.79 13.18 0 1 311.82,250.67"/>
+<animate attributeName="opacity" values="0.86;0.86;0;0;0.86;0.86" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="16.40s" begin="-0.08s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.66">+<animateMotion dur="17.65s" begin="-17.61s" repeatCount="indefinite" path="M 318.57,252.25 A 106.37,39.36 13.18 0 1 111.43,203.75 A 106.37,39.36 13.18 0 1 318.57,252.25"/>
+<animate attributeName="opacity" values="0.66;0.66;0;0;0.66;0.66" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="17.65s" begin="-17.61s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.62">+<animateMotion dur="18.92s" begin="-18.77s" repeatCount="indefinite" path="M 325.48,253.87 A 113.47,41.98 13.18 0 1 104.52,202.13 A 113.47,41.98 13.18 0 1 325.48,253.87"/>
+<animate attributeName="opacity" values="0.62;0.62;0;0;0.62;0.62" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="18.92s" begin="-18.77s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.94">#<animateMotion dur="20.23s" begin="-19.96s" repeatCount="indefinite" path="M 332.53,255.52 A 120.71,44.66 13.18 0 1 97.47,200.48 A 120.71,44.66 13.18 0 1 332.53,255.52"/>
+<animate attributeName="opacity" values="0.94;0.94;0;0;0.94;0.94" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="20.23s" begin="-19.96s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.67">+<animateMotion dur="21.55s" begin="-21.16s" repeatCount="indefinite" path="M 339.71,257.20 A 128.08,47.39 13.18 0 1 90.29,198.80 A 128.08,47.39 13.18 0 1 339.71,257.20"/>
+<animate attributeName="opacity" values="0.67;0.67;0;0;0.67;0.67" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="21.55s" begin="-21.16s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.45">:<animateMotion dur="22.90s" begin="-22.39s" repeatCount="indefinite" path="M 346.98,258.90 A 135.54,50.15 13.18 0 1 83.02,197.10 A 135.54,50.15 13.18 0 1 346.98,258.90"/>
+<animate attributeName="opacity" values="0.45;0.45;0;0;0.45;0.45" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="22.90s" begin="-22.39s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.42">:<animateMotion dur="28.41s" begin="-27.40s" repeatCount="indefinite" path="M 376.77,265.88 A 166.14,61.47 13.18 0 1 53.23,190.12 A 166.14,61.47 13.18 0 1 376.77,265.88"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.52">·<animateMotion dur="25.31s" begin="-8.16s" repeatCount="indefinite" path="M 360.02,261.96 A 148.94,55.11 13.18 0 1 69.98,194.04 A 148.94,55.11 13.18 0 1 360.02,261.96"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.69">*<animateMotion dur="22.83s" begin="-7.13s" repeatCount="indefinite" path="M 346.62,258.82 A 135.18,50.02 13.18 0 1 83.38,197.18 A 135.18,50.02 13.18 0 1 346.62,258.82"/>
+<animate attributeName="opacity" values="0.69;0.69;0;0;0.69;0.69" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="22.83s" begin="-7.13s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.93">#<animateMotion dur="12.44s" begin="-5.12s" repeatCount="indefinite" path="M 278.10,228.00 A 63.10,63.10 0.00 0 1 151.90,228.00 A 63.10,63.10 0.00 0 1 278.10,228.00"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.84">o<animateMotion dur="11.13s" begin="-4.47s" repeatCount="indefinite" path="M 272.14,228.00 A 57.14,57.14 0.00 0 1 157.86,228.00 A 57.14,57.14 0.00 0 1 272.14,228.00"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.84">o<animateMotion dur="11.13s" begin="-1.10s" repeatCount="indefinite" path="M 272.14,228.00 A 57.14,57.14 0.00 0 1 157.86,228.00 A 57.14,57.14 0.00 0 1 272.14,228.00"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.93">#<animateMotion dur="12.44s" begin="-1.10s" repeatCount="indefinite" path="M 278.10,228.00 A 63.10,63.10 0.00 0 1 151.90,228.00 A 63.10,63.10 0.00 0 1 278.10,228.00"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.47">:<animateMotion dur="14.81s" begin="-1.11s" repeatCount="indefinite" path="M 303.22,248.66 A 90.61,33.52 13.18 0 1 126.78,207.34 A 90.61,33.52 13.18 0 1 303.22,248.66"/>
+<animate attributeName="opacity" values="0.47;0.47;0;0;0.47;0.47" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="14.81s" begin="-1.11s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.69">*<animateMotion dur="15.61s" begin="-0.99s" repeatCount="indefinite" path="M 307.56,249.67 A 95.07,35.17 13.18 0 1 122.44,206.33 A 95.07,35.17 13.18 0 1 307.56,249.67"/>
+<animate attributeName="opacity" values="0.69;0.69;0;0;0.69;0.69" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="15.61s" begin="-0.99s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.87">#<animateMotion dur="16.50s" begin="-0.87s" repeatCount="indefinite" path="M 312.37,250.80 A 100.01,37.00 13.18 0 1 117.63,205.20 A 100.01,37.00 13.18 0 1 312.37,250.80"/>
+<animate attributeName="opacity" values="0.87;0.87;0;0;0.87;0.87" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="16.50s" begin="-0.87s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.55">·<animateMotion dur="18.49s" begin="-0.63s" repeatCount="indefinite" path="M 323.14,253.32 A 111.07,41.09 13.18 0 1 106.86,202.68 A 111.07,41.09 13.18 0 1 323.14,253.32"/>
+<animate attributeName="opacity" values="0.55;0.55;0;0;0.55;0.55" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="18.49s" begin="-0.63s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.81">o<animateMotion dur="19.57s" begin="-0.51s" repeatCount="indefinite" path="M 328.99,254.69 A 117.07,43.32 13.18 0 1 101.01,201.31 A 117.07,43.32 13.18 0 1 328.99,254.69"/>
+<animate attributeName="opacity" values="0.81;0.81;0;0;0.81;0.81" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="19.57s" begin="-0.51s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.91">#<animateMotion dur="20.70s" begin="-0.40s" repeatCount="indefinite" path="M 335.09,256.12 A 123.34,45.64 13.18 0 1 94.91,199.88 A 123.34,45.64 13.18 0 1 335.09,256.12"/>
+<animate attributeName="opacity" values="0.91;0.91;0;0;0.91;0.91" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="20.70s" begin="-0.40s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.46">:<animateMotion dur="23.07s" begin="-0.16s" repeatCount="indefinite" path="M 347.91,259.12 A 136.50,50.51 13.18 0 1 82.09,196.88 A 136.50,50.51 13.18 0 1 347.91,259.12"/>
+<animate attributeName="opacity" values="0.46;0.46;0;0;0.46;0.46" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="23.07s" begin="-0.16s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.52">·<animateMotion dur="24.30s" begin="-0.04s" repeatCount="indefinite" path="M 354.57,260.68 A 143.34,53.04 13.18 0 1 75.43,195.32 A 143.34,53.04 13.18 0 1 354.57,260.68"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.53">·<animateMotion dur="25.56s" begin="-25.48s" repeatCount="indefinite" path="M 361.36,262.27 A 150.32,55.62 13.18 0 1 68.64,193.73 A 150.32,55.62 13.18 0 1 361.36,262.27"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.44">:<animateMotion dur="28.13s" begin="-27.82s" repeatCount="indefinite" path="M 375.29,265.53 A 164.63,60.91 13.18 0 1 54.71,190.47 A 164.63,60.91 13.18 0 1 375.29,265.53"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.51">·<animateMotion dur="26.92s" begin="-8.09s" repeatCount="indefinite" path="M 368.72,263.99 A 157.88,58.42 13.18 0 1 61.28,192.01 A 157.88,58.42 13.18 0 1 368.72,263.99"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.93">#<animateMotion dur="12.45s" begin="-4.75s" repeatCount="indefinite" path="M 278.15,228.00 A 63.15,63.15 0.00 0 1 151.85,228.00 A 63.15,63.15 0.00 0 1 278.15,228.00"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.89">#<animateMotion dur="11.34s" begin="-4.18s" repeatCount="indefinite" path="M 273.09,228.00 A 58.09,58.09 0.00 0 1 156.91,228.00 A 58.09,58.09 0.00 0 1 273.09,228.00"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.72">*<animateMotion dur="22.63s" begin="-6.24s" repeatCount="indefinite" path="M 345.54,258.57 A 134.07,49.61 13.18 0 1 84.46,197.43 A 134.07,49.61 13.18 0 1 345.54,258.57"/>
+<animate attributeName="opacity" values="0.72;0.72;0;0;0.72;0.72" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="22.63s" begin="-6.24s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.87">#<animateMotion dur="16.75s" begin="-3.07s" repeatCount="indefinite" path="M 313.70,251.11 A 101.37,37.51 13.18 0 1 116.30,204.89 A 101.37,37.51 13.18 0 1 313.70,251.11"/>
+<animate attributeName="opacity" values="0.87;0.87;0;0;0.87;0.87" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="16.75s" begin="-3.07s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.89">#<animateMotion dur="11.34s" begin="-1.49s" repeatCount="indefinite" path="M 273.09,228.00 A 58.09,58.09 0.00 0 1 156.91,228.00 A 58.09,58.09 0.00 0 1 273.09,228.00"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.93">#<animateMotion dur="12.45s" begin="-1.47s" repeatCount="indefinite" path="M 278.15,228.00 A 63.15,63.15 0.00 0 1 151.85,228.00 A 63.15,63.15 0.00 0 1 278.15,228.00"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.88">#<animateMotion dur="16.64s" begin="-2.41s" repeatCount="indefinite" path="M 313.11,250.97 A 100.76,37.28 13.18 0 1 116.89,205.03 A 100.76,37.28 13.18 0 1 313.11,250.97"/>
+<animate attributeName="opacity" values="0.88;0.88;0;0;0.88;0.88" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="16.64s" begin="-2.41s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.91">#<animateMotion dur="16.84s" begin="-2.22s" repeatCount="indefinite" path="M 314.21,251.23 A 101.90,37.70 13.18 0 1 115.79,204.77 A 101.90,37.70 13.18 0 1 314.21,251.23"/>
+<animate attributeName="opacity" values="0.91;0.91;0;0;0.91;0.91" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="16.84s" begin="-2.22s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.88">#<animateMotion dur="17.16s" begin="-2.05s" repeatCount="indefinite" path="M 315.95,251.64 A 103.68,38.36 13.18 0 1 114.05,204.36 A 103.68,38.36 13.18 0 1 315.95,251.64"/>
+<animate attributeName="opacity" values="0.88;0.88;0;0;0.88;0.88" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="17.16s" begin="-2.05s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.77">o<animateMotion dur="17.59s" begin="-1.89s" repeatCount="indefinite" path="M 318.28,252.18 A 106.07,39.25 13.18 0 1 111.72,203.82 A 106.07,39.25 13.18 0 1 318.28,252.18"/>
+<animate attributeName="opacity" values="0.77;0.77;0;0;0.77;0.77" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="17.59s" begin="-1.89s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.56">·<animateMotion dur="18.75s" begin="-1.60s" repeatCount="indefinite" path="M 324.56,253.65 A 112.53,41.63 13.18 0 1 105.44,202.35 A 112.53,41.63 13.18 0 1 324.56,253.65"/>
+<animate attributeName="opacity" values="0.56;0.56;0;0;0.56;0.56" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="18.75s" begin="-1.60s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.73">*<animateMotion dur="19.47s" begin="-1.46s" repeatCount="indefinite" path="M 328.43,254.56 A 116.50,43.10 13.18 0 1 101.57,201.44 A 116.50,43.10 13.18 0 1 328.43,254.56"/>
+<animate attributeName="opacity" values="0.73;0.73;0;0;0.73;0.73" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="19.47s" begin="-1.46s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.92">#<animateMotion dur="20.26s" begin="-1.33s" repeatCount="indefinite" path="M 332.71,255.56 A 120.90,44.73 13.18 0 1 97.29,200.44 A 120.90,44.73 13.18 0 1 332.71,255.56"/>
+<animate attributeName="opacity" values="0.92;0.92;0;0;0.92;0.92" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="20.26s" begin="-1.33s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.83">o<animateMotion dur="21.12s" begin="-1.21s" repeatCount="indefinite" path="M 337.38,256.65 A 125.69,46.50 13.18 0 1 92.62,199.35 A 125.69,46.50 13.18 0 1 337.38,256.65"/>
+<animate attributeName="opacity" values="0.83;0.83;0;0;0.83;0.83" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="21.12s" begin="-1.21s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.52">·<animateMotion dur="24.05s" begin="-0.84s" repeatCount="indefinite" path="M 353.22,260.36 A 141.96,52.53 13.18 0 1 76.78,195.64 A 141.96,52.53 13.18 0 1 353.22,260.36"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.80">o<animateMotion dur="12.95s" begin="-4.57s" repeatCount="indefinite" path="M 280.40,228.00 A 65.40,65.40 0.00 0 1 149.60,228.00 A 65.40,65.40 0.00 0 1 280.40,228.00"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.96">@<animateMotion dur="12.06s" begin="-4.07s" repeatCount="indefinite" path="M 276.36,228.00 A 61.36,61.36 0.00 0 1 153.64,228.00 A 61.36,61.36 0.00 0 1 276.36,228.00"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.88">#<animateMotion dur="11.31s" begin="-3.63s" repeatCount="indefinite" path="M 272.93,228.00 A 57.93,57.93 0.00 0 1 157.07,228.00 A 57.93,57.93 0.00 0 1 272.93,228.00"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.70">*<animateMotion dur="10.71s" begin="-3.24s" repeatCount="indefinite" path="M 270.22,228.00 A 55.22,55.22 0.00 0 1 159.78,228.00 A 55.22,55.22 0.00 0 1 270.22,228.00"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.58">·<animateMotion dur="23.01s" begin="-5.34s" repeatCount="indefinite" path="M 347.58,259.04 A 136.17,50.38 13.18 0 1 82.42,196.96 A 136.17,50.38 13.18 0 1 347.58,259.04"/>
+<animate attributeName="opacity" values="0.58;0.58;0;0;0.58;0.58" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="23.01s" begin="-5.34s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.71">*<animateMotion dur="22.40s" begin="-5.00s" repeatCount="indefinite" path="M 344.29,258.27 A 132.78,49.13 13.18 0 1 85.71,197.73 A 132.78,49.13 13.18 0 1 344.29,258.27"/>
+<animate attributeName="opacity" values="0.71;0.71;0;0;0.71;0.71" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="22.40s" begin="-5.00s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.80">o<animateMotion dur="21.87s" begin="-4.67s" repeatCount="indefinite" path="M 341.42,257.60 A 129.84,48.04 13.18 0 1 88.58,198.40 A 129.84,48.04 13.18 0 1 341.42,257.60"/>
+<animate attributeName="opacity" values="0.80;0.80;0;0;0.80;0.80" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="21.87s" begin="-4.67s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.88">#<animateMotion dur="11.31s" begin="-2.02s" repeatCount="indefinite" path="M 272.93,228.00 A 57.93,57.93 0.00 0 1 157.07,228.00 A 57.93,57.93 0.00 0 1 272.93,228.00"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.96">@<animateMotion dur="12.06s" begin="-1.96s" repeatCount="indefinite" path="M 276.36,228.00 A 61.36,61.36 0.00 0 1 153.64,228.00 A 61.36,61.36 0.00 0 1 276.36,228.00"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.82">o<animateMotion dur="20.80s" begin="-3.82s" repeatCount="indefinite" path="M 335.63,256.24 A 123.89,45.84 13.18 0 1 94.37,199.76 A 123.89,45.84 13.18 0 1 335.63,256.24"/>
+<animate attributeName="opacity" values="0.82;0.82;0;0;0.82;0.82" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="20.80s" begin="-3.82s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.82">o<animateMotion dur="20.63s" begin="-3.57s" repeatCount="indefinite" path="M 334.72,256.03 A 122.96,45.49 13.18 0 1 95.28,199.97 A 122.96,45.49 13.18 0 1 334.72,256.03"/>
+<animate attributeName="opacity" values="0.82;0.82;0;0;0.82;0.82" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="20.63s" begin="-3.57s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.83">o<animateMotion dur="20.56s" begin="-3.34s" repeatCount="indefinite" path="M 334.34,255.94 A 122.57,45.35 13.18 0 1 95.66,200.06 A 122.57,45.35 13.18 0 1 334.34,255.94"/>
+<animate attributeName="opacity" values="0.83;0.83;0;0;0.83;0.83" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="20.56s" begin="-3.34s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.86">o<animateMotion dur="20.59s" begin="-3.12s" repeatCount="indefinite" path="M 334.50,255.98 A 122.73,45.41 13.18 0 1 95.50,200.02 A 122.73,45.41 13.18 0 1 334.50,255.98"/>
+<animate attributeName="opacity" values="0.86;0.86;0;0;0.86;0.86" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="20.59s" begin="-3.12s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.89">#<animateMotion dur="20.72s" begin="-2.92s" repeatCount="indefinite" path="M 335.20,256.14 A 123.45,45.68 13.18 0 1 94.80,199.86 A 123.45,45.68 13.18 0 1 335.20,256.14"/>
+<animate attributeName="opacity" values="0.89;0.89;0;0;0.89;0.89" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="20.72s" begin="-2.92s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.90">#<animateMotion dur="20.95s" begin="-2.74s" repeatCount="indefinite" path="M 336.42,256.43 A 124.71,46.14 13.18 0 1 93.58,199.57 A 124.71,46.14 13.18 0 1 336.42,256.43"/>
+<animate attributeName="opacity" values="0.90;0.90;0;0;0.90;0.90" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="20.95s" begin="-2.74s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.85">o<animateMotion dur="21.27s" begin="-2.56s" repeatCount="indefinite" path="M 338.16,256.84 A 126.49,46.80 13.18 0 1 91.84,199.16 A 126.49,46.80 13.18 0 1 338.16,256.84"/>
+<animate attributeName="opacity" values="0.85;0.85;0;0;0.85;0.85" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="21.27s" begin="-2.56s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.72">*<animateMotion dur="21.68s" begin="-2.40s" repeatCount="indefinite" path="M 340.38,257.36 A 128.77,47.65 13.18 0 1 89.62,198.64 A 128.77,47.65 13.18 0 1 340.38,257.36"/>
+<animate attributeName="opacity" values="0.72;0.72;0;0;0.72;0.72" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="21.68s" begin="-2.40s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.45">:<animateMotion dur="22.75s" begin="-2.09s" repeatCount="indefinite" path="M 346.20,258.72 A 134.74,49.86 13.18 0 1 83.80,197.28 A 134.74,49.86 13.18 0 1 346.20,258.72"/>
+<animate attributeName="opacity" values="0.45;0.45;0;0;0.45;0.45" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="22.75s" begin="-2.09s" repeatCount="indefinite"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.53">·<animateMotion dur="25.76s" begin="-1.55s" repeatCount="indefinite" path="M 362.45,262.52 A 151.44,56.03 13.18 0 1 67.55,193.48 A 151.44,56.03 13.18 0 1 362.45,262.52"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.71">*<animateMotion dur="13.22s" begin="-4.11s" repeatCount="indefinite" path="M 281.63,228.00 A 66.63,66.63 0.00 0 1 148.37,228.00 A 66.63,66.63 0.00 0 1 281.63,228.00"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.87">#<animateMotion dur="12.70s" begin="-3.75s" repeatCount="indefinite" path="M 279.29,228.00 A 64.29,64.29 0.00 0 1 150.71,228.00 A 64.29,64.29 0.00 0 1 279.29,228.00"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.95">#<animateMotion dur="12.35s" begin="-3.43s" repeatCount="indefinite" path="M 277.67,228.00 A 62.67,62.67 0.00 0 1 152.33,228.00 A 62.67,62.67 0.00 0 1 277.67,228.00"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.96">@<animateMotion dur="12.17s" begin="-3.15s" repeatCount="indefinite" path="M 276.85,228.00 A 61.85,61.85 0.00 0 1 153.15,228.00 A 61.85,61.85 0.00 0 1 276.85,228.00"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.96">@<animateMotion dur="12.17s" begin="-2.93s" repeatCount="indefinite" path="M 276.85,228.00 A 61.85,61.85 0.00 0 1 153.15,228.00 A 61.85,61.85 0.00 0 1 276.85,228.00"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.95">#<animateMotion dur="12.35s" begin="-2.75s" repeatCount="indefinite" path="M 277.67,228.00 A 62.67,62.67 0.00 0 1 152.33,228.00 A 62.67,62.67 0.00 0 1 277.67,228.00"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.87">#<animateMotion dur="12.70s" begin="-2.61s" repeatCount="indefinite" path="M 279.29,228.00 A 64.29,64.29 0.00 0 1 150.71,228.00 A 64.29,64.29 0.00 0 1 279.29,228.00"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.71">*<animateMotion dur="13.22s" begin="-2.49s" repeatCount="indefinite" path="M 281.63,228.00 A 66.63,66.63 0.00 0 1 148.37,228.00 A 66.63,66.63 0.00 0 1 281.63,228.00"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.51">·<animateMotion dur="25.11s" begin="-4.83s" repeatCount="indefinite" path="M 358.96,261.71 A 147.85,54.70 13.18 0 1 71.04,194.29 A 147.85,54.70 13.18 0 1 358.96,261.71"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.49">:<animateMotion dur="24.68s" begin="-4.31s" repeatCount="indefinite" path="M 356.61,261.16 A 145.44,53.81 13.18 0 1 73.39,194.84 A 145.44,53.81 13.18 0 1 356.61,261.16"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.51">·<animateMotion dur="25.05s" begin="-3.25s" repeatCount="indefinite" path="M 358.63,261.63 A 147.52,54.58 13.18 0 1 71.37,194.37 A 147.52,54.58 13.18 0 1 358.63,261.63"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.49">:<animateMotion dur="27.39s" begin="-2.45s" repeatCount="indefinite" path="M 371.29,264.59 A 160.51,59.39 13.18 0 1 58.71,191.41 A 160.51,59.39 13.18 0 1 371.29,264.59"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.44">:<animateMotion dur="28.06s" begin="-2.30s" repeatCount="indefinite" path="M 374.91,265.44 A 164.23,60.77 13.18 0 1 55.09,190.56 A 164.23,60.77 13.18 0 1 374.91,265.44"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.41">:<animateMotion dur="37.96s" begin="-9.27s" repeatCount="indefinite" path="M 428.48,277.98 A 219.25,81.12 13.18 0 1 1.52,178.02 A 219.25,81.12 13.18 0 1 428.48,277.98"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.44">:<animateMotion dur="35.92s" begin="-8.18s" repeatCount="indefinite" path="M 417.42,275.40 A 207.90,76.92 13.18 0 1 12.58,180.60 A 207.90,76.92 13.18 0 1 417.42,275.40"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.42">:<animateMotion dur="53.56s" begin="-15.46s" repeatCount="indefinite" path="M 512.85,297.74 A 305.91,113.19 13.18 0 1 -82.85,158.26 A 305.91,113.19 13.18 0 1 512.85,297.74"/>
+</text>
+<text x="0" y="0" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="0.42">:<animateMotion dur="49.18s" begin="-9.03s" repeatCount="indefinite" path="M 489.16,292.19 A 281.58,104.18 13.18 0 1 -59.16,163.81 A 281.58,104.18 13.18 0 1 489.16,292.19"/>
+</text>
+<circle cx="215" cy="225" r="107" fill="none" stroke="#34383a" stroke-dasharray="2 8"><animateTransform attributeName="transform" type="rotate" from="0 215 225" to="360 215 225" dur="48s" repeatCount="indefinite"/></circle>
 <path d="M40 92 L72 92" fill="none" stroke="#34383a" stroke-width="1" />
 <path d="M40 92 L40 111" fill="none" stroke="#34383a" stroke-width="1" />
 <path d="M390 92 L358 92" fill="none" stroke="#34383a" stroke-width="1" />

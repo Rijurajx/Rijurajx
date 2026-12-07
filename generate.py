@@ -41,19 +41,20 @@ def render(theme, stats):
         add(f'<circle cx="{x:.2f}" cy="{y:.2f}" r="{r}" fill="{c[color]}" opacity="{opacity}"/>')
     add('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 676" width="960" height="676" role="img" aria-labelledby="title desc">')
     add('<title id="title">Riju Raj Datta — The Observatory</title><desc id="desc">Software engineer exploring intelligent systems, trustworthy infrastructure and human experiences. Selected projects include VOID, Lanthorn, Prapti, Sentinel, SafePay and SceneSetu.</desc>')
-    add('<style>@keyframes orbit-spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}@keyframes disk-shimmer{0%,100%{opacity:.22}50%{opacity:.96}}.orbit-ring{transform-origin:215px 225px;animation:orbit-spin 28s linear infinite}.horizon-ring{transform-origin:215px 228px;animation:orbit-spin 42s linear infinite}.disk-glyph{animation:disk-shimmer 4.5s ease-in-out infinite}a text{transition:opacity .2s}a:hover text{opacity:.78}</style>')
+    add('<style>a text{transition:opacity .2s}a:hover text{opacity:.78}</style>')
     add(f'<rect x="0.5" y="0.5" width="959" height="675" rx="12" fill="{c["bg"]}" stroke="{c["line"]}"/>')
     circle(28,29,4); text(43,34,'THE OBSERVATORY',14,weight=700); text(932,34,'PERSONAL SYSTEM / @RIJURAJX',12,'soft',anchor='end'); line(24,51,936,51)
     # A procedural ASCII accretion disk with a dark event horizon. No external images.
     cx, cy = 215, 228
+    tilt = 0.23
+    tilt_deg = math.degrees(tilt)
+    cos_t, sin_t = math.cos(tilt), math.sin(tilt)
     random.seed(71)
     glyphs = '.:·+*o#@'
-    inner_glyphs = []
-    disk_glyphs = []
     for j in range(32):
         for i in range(50):
             x = (i-24.5)*7.15; y = (j-15.5)*9.5
-            X = x*math.cos(.23)+y*math.sin(.23); Y = -x*math.sin(.23)+y*math.cos(.23)
+            X = x*cos_t+y*sin_t; Y = -x*sin_t+y*cos_t
             r = math.hypot(X,Y); disk = math.hypot(X, Y/.37)
             if r < 52: continue
             ring = math.exp(-((r-61)/8)**2)*.9
@@ -65,19 +66,30 @@ def render(theme, stats):
             if v < .13 or random.random() > min(.99,v*1.6): continue
             idx = min(7,max(0,int(v*8)))
             op = min(.96,.30+v*.75)
-            theta = math.atan2(Y/.37, X)
-            delay = -((theta + math.pi) / (2 * math.pi)) * 4.5
-            el = f'<text x="{round(cx+x,2)}" y="{round(cy+y,2)}" fill="{c["ink"]}" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle"'
-            if r < 75 and ring >= bands:
-                inner_glyphs.append(f'{el} opacity="{op:.2f}">{html.escape(glyphs[idx])}</text>')
+            is_inner = (r < 75 and ring >= bands)
+            if is_inner:
+                rx = r; ry = r; rot_deg = 0.0
+                theta = math.atan2(y, x)
+                dur = 10.0 + (r - 52.0) * 0.22
+                x0 = cx + rx; y0 = cy
+                x1 = cx - rx; y1 = cy
             else:
-                disk_glyphs.append(f'{el} class="disk-glyph" style="animation-delay:{delay:.2f}s" opacity="{op:.2f}">{html.escape(glyphs[idx])}</text>')
-    add('<g class="horizon-ring">')
-    a.extend(inner_glyphs)
-    add('</g>')
-    a.extend(disk_glyphs)
+                rx = disk; ry = disk * 0.37; rot_deg = tilt_deg
+                theta = math.atan2(Y / 0.37, X)
+                dur = 12.0 + max(0.0, disk - 75.0) * 0.18
+                x0 = cx + rx * cos_t; y0 = cy + rx * sin_t
+                x1 = cx - rx * cos_t; y1 = cy - rx * sin_t
+            if theta < 0:
+                theta += 2 * math.pi
+            begin = -(theta / (2 * math.pi)) * dur
+            path = f'M {x0:.2f},{y0:.2f} A {rx:.2f},{ry:.2f} {rot_deg:.2f} 0 1 {x1:.2f},{y1:.2f} A {rx:.2f},{ry:.2f} {rot_deg:.2f} 0 1 {x0:.2f},{y0:.2f}'
+            add(f'<text x="0" y="0" fill="{c["ink"]}" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="{op:.2f}">{html.escape(glyphs[idx])}<animateMotion dur="{dur:.2f}s" begin="{begin:.2f}s" repeatCount="indefinite" path="{path}"/>')
+            if not is_inner and ry < 52:
+                # Smoothly occlude behind the central planet/event horizon on the back pass
+                add(f'<animate attributeName="opacity" values="{op:.2f};{op:.2f};0;0;{op:.2f};{op:.2f}" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="{dur:.2f}s" begin="{begin:.2f}s" repeatCount="indefinite"/>')
+            add('</text>')
     # subtle orbit / coordinate marks
-    add(f'<circle class="orbit-ring" cx="{cx}" cy="{cy-3}" r="107" fill="none" stroke="{c["line"]}" stroke-dasharray="2 8"/>')
+    add(f'<circle cx="{cx}" cy="{cy-3}" r="107" fill="none" stroke="{c["line"]}" stroke-dasharray="2 8"><animateTransform attributeName="transform" type="rotate" from="0 {cx} {cy-3}" to="360 {cx} {cy-3}" dur="48s" repeatCount="indefinite"/></circle>')
     line(40,92,72,92); line(40,92,40,111); line(390,92,358,92); line(390,92,390,111)
     line(40,355,72,355); line(40,355,40,336); line(390,355,358,355); line(390,355,390,336)
     text(51,112,'FIG. 01',11,'muted'); text(379,343,'NOT TO SCALE',10,'muted',anchor='end')
