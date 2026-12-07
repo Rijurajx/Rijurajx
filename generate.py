@@ -40,13 +40,16 @@ def render(theme, stats):
     def circle(x,y,r, color='ink',opacity=1):
         add(f'<circle cx="{x:.2f}" cy="{y:.2f}" r="{r}" fill="{c[color]}" opacity="{opacity}"/>')
     add('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 676" width="960" height="676" role="img" aria-labelledby="title desc">')
-    add('<title id="title">Riju Raj Datta — The Observatory</title><desc id="desc">Software engineer exploring intelligent systems, trustworthy infrastructure and human experiences. Selected projects include AEGIS, Sentinel, VOID, PokeInfo, Lanthorn and AntarikXplorer.</desc>')
+    add('<title id="title">Riju Raj Datta — The Observatory</title><desc id="desc">Software engineer exploring intelligent systems, trustworthy infrastructure and human experiences. Selected projects include VOID, Lanthorn, Prapti, Sentinel, SafePay and SceneSetu.</desc>')
+    add('<style>@keyframes orbit-spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}@keyframes disk-shimmer{0%,100%{opacity:.22}50%{opacity:.96}}.orbit-ring{transform-origin:215px 225px;animation:orbit-spin 28s linear infinite}.horizon-ring{transform-origin:215px 228px;animation:orbit-spin 42s linear infinite}.disk-glyph{animation:disk-shimmer 4.5s ease-in-out infinite}a text{transition:opacity .2s}a:hover text{opacity:.78}</style>')
     add(f'<rect x="0.5" y="0.5" width="959" height="675" rx="12" fill="{c["bg"]}" stroke="{c["line"]}"/>')
     circle(28,29,4); text(43,34,'THE OBSERVATORY',14,weight=700); text(932,34,'PERSONAL SYSTEM / @RIJURAJX',12,'soft',anchor='end'); line(24,51,936,51)
     # A procedural ASCII accretion disk with a dark event horizon. No external images.
     cx, cy = 215, 228
     random.seed(71)
     glyphs = '.:·+*o#@'
+    inner_glyphs = []
+    disk_glyphs = []
     for j in range(32):
         for i in range(50):
             x = (i-24.5)*7.15; y = (j-15.5)*9.5
@@ -61,9 +64,20 @@ def render(theme, stats):
             if random.random() < .016 and r > 90: v = max(v,.16)
             if v < .13 or random.random() > min(.99,v*1.6): continue
             idx = min(7,max(0,int(v*8)))
-            text(round(cx+x,2),round(cy+y,2),glyphs[idx],10,'ink',weight=400,anchor='middle',extra=f'opacity="{min(.96,.30+v*.75):.2f}"')
+            op = min(.96,.30+v*.75)
+            theta = math.atan2(Y/.37, X)
+            delay = -((theta + math.pi) / (2 * math.pi)) * 4.5
+            el = f'<text x="{round(cx+x,2)}" y="{round(cy+y,2)}" fill="{c["ink"]}" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle"'
+            if r < 75 and ring >= bands:
+                inner_glyphs.append(f'{el} opacity="{op:.2f}">{html.escape(glyphs[idx])}</text>')
+            else:
+                disk_glyphs.append(f'{el} class="disk-glyph" style="animation-delay:{delay:.2f}s" opacity="{op:.2f}">{html.escape(glyphs[idx])}</text>')
+    add('<g class="horizon-ring">')
+    a.extend(inner_glyphs)
+    add('</g>')
+    a.extend(disk_glyphs)
     # subtle orbit / coordinate marks
-    add(f'<circle cx="{cx}" cy="{cy-3}" r="107" fill="none" stroke="{c["line"]}" stroke-dasharray="2 8"/>')
+    add(f'<circle class="orbit-ring" cx="{cx}" cy="{cy-3}" r="107" fill="none" stroke="{c["line"]}" stroke-dasharray="2 8"/>')
     line(40,92,72,92); line(40,92,40,111); line(390,92,358,92); line(390,92,390,111)
     line(40,355,72,355); line(40,355,40,336); line(390,355,358,355); line(390,355,390,336)
     text(51,112,'FIG. 01',11,'muted'); text(379,343,'NOT TO SCALE',10,'muted',anchor='end')
@@ -81,10 +95,19 @@ def render(theme, stats):
     line(24,397,936,397)
     text(28,421,'02 / FIELD EXPERIMENTS',12,'muted',weight=700)
     text(932,421,'SELECTED WORK',11,'muted',anchor='end')
-    projects = [ ('AEGIS','Evidence-first missing-person search'),('SENTINEL','Financial threat intelligence'),('VOID','Context-aware research workspace'),('POKEINFO','Live game data and tools'),('LANTHORN','Knowledge, explored by lamplight'),('ANTARIKXPLORER','Immersive exoplanet exploration') ]
-    for i,(name,desc) in enumerate(projects):
+    projects = [
+        ('VOID', 'Context-aware research workspace', 'https://github.com/Rijurajx/void'),
+        ('LANTHORN', 'Knowledge, explored by lamplight', 'https://github.com/Rijurajx/lanthorn'),
+        ('PRAPTI', 'Entitlement discovery for citizens', 'https://github.com/Rijurajx/prapti'),
+        ('SENTINEL', 'Financial threat intelligence', 'https://github.com/Rijurajx/Sentinel'),
+        ('SAFEPAY', 'Secure payment & fraud protection', 'https://github.com/Rijurajx/SafePay'),
+        ('SCENESETU', 'AI content ops & campaign engine', 'https://github.com/Rijurajx/scenesetu'),
+    ]
+    for i,(name,desc,url) in enumerate(projects):
         x = 28 if i < 3 else 490; y = 449 + (i%3)*29
+        add(f'<a href="{html.escape(url)}" target="_blank">')
         text(x,y,f'{i+1:02}',11,'muted'); text(x+27,y,name,13,weight=700); text(x+165,y,desc,15,'soft',mono=False)
+        add('</a>')
     line(24,523,936,523)
     text(28,547,'03 / PUBLIC GITHUB TELEMETRY',12,'muted',weight=700)
     text(932,547,'SNAPSHOT / '+stats['as_of'],11,'muted',anchor='end')

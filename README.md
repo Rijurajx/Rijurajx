@@ -7,3 +7,5 @@
 </a>
 
 <sub> [Portfolio](https://rijurajdatta.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/rijuraj-datta/) · [PokeInfo](https://poke-info.com/) · [How this profile is generated](./generate.py) </sub>
+
+<sub> Selected Work: [VOID](https://github.com/Rijurajx/void) · [Lanthorn](https://github.com/Rijurajx/lanthorn) · [Prapti](https://github.com/Rijurajx/prapti) · [Sentinel](https://github.com/Rijurajx/Sentinel) · [SafePay](https://github.com/Rijurajx/SafePay) · [SceneSetu](https://github.com/Rijurajx/scenesetu) </sub>
