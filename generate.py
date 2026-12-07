@@ -44,48 +44,67 @@ def render(theme, stats):
     add('<style>a text{transition:opacity .2s}a:hover text{opacity:.78}</style>')
     add(f'<rect x="0.5" y="0.5" width="959" height="675" rx="12" fill="{c["bg"]}" stroke="{c["line"]}"/>')
     circle(28,29,4); text(43,34,'THE OBSERVATORY',14,weight=700); text(932,34,'PERSONAL SYSTEM / @RIJURAJX',12,'soft',anchor='end'); line(24,51,936,51)
-    # A procedural ASCII accretion disk with a dark event horizon. No external images.
+    # A procedural ASCII Saturn with shaded planet bands and orbiting rings. No external images.
     cx, cy = 215, 228
     tilt = 0.23
     tilt_deg = math.degrees(tilt)
     cos_t, sin_t = math.cos(tilt), math.sin(tilt)
     random.seed(71)
     glyphs = '.:·+*o#@'
-    for j in range(32):
-        for i in range(50):
-            x = (i-24.5)*7.15; y = (j-15.5)*9.5
-            X = x*cos_t+y*sin_t; Y = -x*sin_t+y*cos_t
-            r = math.hypot(X,Y); disk = math.hypot(X, Y/.37)
-            if r < 52: continue
-            ring = math.exp(-((r-61)/8)**2)*.9
-            bands = math.exp(-((disk-113)/29)**2)*(.64+.30*math.sin(disk*.25+X*.02))
-            outer = math.exp(-((disk-153)/16)**2)*.31
-            lens = math.exp(-((r-83)/6)**2)*.20*(.6+.4*math.sin(X*.05))
-            v = max(ring,bands,outer,lens)
-            if random.random() < .016 and r > 90: v = max(v,.16)
-            if v < .13 or random.random() > min(.99,v*1.6): continue
-            idx = min(7,max(0,int(v*8)))
-            op = min(.96,.30+v*.75)
-            is_inner = (r < 75 and ring >= bands)
-            if is_inner:
-                rx = r; ry = r; rot_deg = 0.0
-                theta = math.atan2(y, x)
-                dur = 10.0 + (r - 52.0) * 0.22
-                x0 = cx + rx; y0 = cy
-                x1 = cx - rx; y1 = cy
-            else:
-                rx = disk; ry = disk * 0.37; rot_deg = tilt_deg
-                theta = math.atan2(Y / 0.37, X)
-                dur = 12.0 + max(0.0, disk - 75.0) * 0.18
-                x0 = cx + rx * cos_t; y0 = cy + rx * sin_t
-                x1 = cx - rx * cos_t; y1 = cy - rx * sin_t
-            if theta < 0:
-                theta += 2 * math.pi
-            begin = -(theta / (2 * math.pi)) * dur
-            path = f'M {x0:.2f},{y0:.2f} A {rx:.2f},{ry:.2f} {rot_deg:.2f} 0 1 {x1:.2f},{y1:.2f} A {rx:.2f},{ry:.2f} {rot_deg:.2f} 0 1 {x0:.2f},{y0:.2f}'
-            add(f'<text x="0" y="0" fill="{c["ink"]}" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="middle" opacity="{op:.2f}">{html.escape(glyphs[idx])}<animateMotion dur="{dur:.2f}s" begin="{begin:.2f}s" repeatCount="indefinite" path="{path}"/>')
-            if not is_inner and ry < 52:
-                # Smoothly occlude behind the central planet/event horizon on the back pass
+    planet_r = 48.0
+    # 1. Shaded ASCII Saturn globe
+    for j in range(-9, 10):
+        for i in range(-13, 14):
+            px = i * 3.8
+            py = j * 5.2
+            rr = math.hypot(px, py)
+            if rr > planet_r - 1.5:
+                continue
+            # Rotate into planet-tilt coordinates for atmospheric bands
+            pX = px * cos_t + py * sin_t
+            pY = -px * sin_t + py * cos_t
+            z = math.sqrt(max(0.0, planet_r * planet_r - rr * rr)) / planet_r
+            # Top-left directional lighting + latitude bands
+            light = max(0.15, 0.55 * z + 0.35 * (-px / planet_r) + 0.25 * (-py / planet_r))
+            band = 0.72 + 0.28 * math.cos(pY * 0.28)
+            val = min(0.98, light * band)
+            idx = min(7, max(0, int(val * 7.5)))
+            op = min(0.95, 0.28 + val * 0.70)
+            text(round(cx + px, 2), round(cy + py, 2), glyphs[idx], 8.5, 'ink', weight=400, anchor='middle', extra=f'opacity="{op:.2f}"')
+    # 2. Dense, orbiting ASCII Saturn rings with Cassini division
+    for j in range(44):
+        for i in range(68):
+            x = (i - 33.5) * 5.35
+            y = (j - 21.5) * 7.1
+            X = x * cos_t + y * sin_t
+            Y = -x * sin_t + y * cos_t
+            r = math.hypot(X, Y)
+            disk = math.hypot(X, Y / 0.37)
+            if disk < 64 or disk > 165:
+                continue
+            # Cassini division gap around disk ~ 116..123
+            if 115 <= disk <= 123:
+                continue
+            inner_ring = math.exp(-((disk - 90) / 19) ** 2) * 0.95
+            outer_ring = math.exp(-((disk - 140) / 16) ** 2) * 0.75
+            theta = math.atan2(Y / 0.37, X)
+            # Clump/density wave modulation so orbital rotation is unmistakably visible
+            clump = 0.65 + 0.35 * math.sin(theta * 3.0 + disk * 0.14)
+            v = max(inner_ring, outer_ring) * clump
+            if v < 0.11 or random.random() > min(0.99, v * 2.1):
+                continue
+            idx = min(7, max(0, int(v * 8)))
+            op = min(0.96, 0.32 + v * 0.68)
+            rx = disk
+            ry = disk * 0.37
+            dur = 7.5 + (disk - 64.0) * 0.11
+            x0 = cx + rx * cos_t; y0 = cy + rx * sin_t
+            x1 = cx - rx * cos_t; y1 = cy - rx * sin_t
+            t_norm = theta if theta >= 0 else theta + 2 * math.pi
+            begin = -(t_norm / (2 * math.pi)) * dur
+            path = f'M {x0:.2f},{y0:.2f} A {rx:.2f},{ry:.2f} {tilt_deg:.2f} 0 1 {x1:.2f},{y1:.2f} A {rx:.2f},{ry:.2f} {tilt_deg:.2f} 0 1 {x0:.2f},{y0:.2f}'
+            add(f'<text x="0" y="0" fill="{c["ink"]}" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="9.5" font-weight="400" text-anchor="middle" opacity="{op:.2f}">{html.escape(glyphs[idx])}<animateMotion dur="{dur:.2f}s" begin="{begin:.2f}s" repeatCount="indefinite" path="{path}"/>')
+            if ry < planet_r:
                 add(f'<animate attributeName="opacity" values="{op:.2f};{op:.2f};0;0;{op:.2f};{op:.2f}" keyTimes="0;0.56;0.67;0.83;0.94;1" dur="{dur:.2f}s" begin="{begin:.2f}s" repeatCount="indefinite"/>')
             add('</text>')
     # subtle orbit / coordinate marks
