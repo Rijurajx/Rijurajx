@@ -1,7 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 676" width="960" height="676" role="img" aria-labelledby="title desc">
-<title id="title">Riju Raj Datta — The Observatory</title><desc id="desc">Software engineer exploring intelligent systems, trustworthy infrastructure and human experiences. Selected projects include VOID, Lanthorn, Prapti, Sentinel, SafePay and SceneSetu.</desc>
-<style>a text{transition:opacity .2s}a:hover text{opacity:.78}</style>
-<rect x="0.5" y="0.5" width="959" height="675" rx="12" fill="#101112" stroke="#34383a"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 428" width="960" height="428" role="img" aria-labelledby="title desc">
+<title id="title">Riju Raj Datta — The Observatory</title><desc id="desc">Software engineer exploring intelligent systems, trustworthy infrastructure and human experiences.</desc>
+<rect x="0.5" y="0.5" width="959" height="427" rx="12" fill="#101112" stroke="#34383a"/>
 <circle cx="28.00" cy="29.00" r="4" fill="#ecece8" opacity="1"/>
 <text x="43" y="34" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="14" font-weight="700" text-anchor="start" >THE OBSERVATORY</text>
 <text x="932" y="34" fill="#a6a8a7" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="12" font-weight="400" text-anchor="end" >PERSONAL SYSTEM / @RIJURAJX</text>
@@ -1381,52 +1380,7 @@
 <text x="438" y="320" fill="#757a7c" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="11" font-weight="700" text-anchor="start" >INTERESTS</text>
 <text x="438" y="340" fill="#ecece8" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="start" >AI systems / computational problems / product design</text>
 <text x="438" y="366" fill="#a6a8a7" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="12" font-weight="400" text-anchor="start" >India  ·  CSE  ·  Engineering beyond the prototype</text>
-<path d="M24 397 L936 397" fill="none" stroke="#34383a" stroke-width="1" />
-<text x="28" y="421" fill="#757a7c" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="12" font-weight="700" text-anchor="start" >02 / FIELD EXPERIMENTS</text>
-<text x="932" y="421" fill="#757a7c" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="11" font-weight="400" text-anchor="end" >SELECTED WORK</text>
-<a href="https://github.com/Rijurajx/void" target="_blank">
-<text x="28" y="449" fill="#757a7c" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="11" font-weight="400" text-anchor="start" >01</text>
-<text x="55" y="449" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="13" font-weight="700" text-anchor="start" >VOID</text>
-<text x="193" y="449" fill="#a6a8a7" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start" >Context-aware research workspace</text>
-</a>
-<a href="https://github.com/Rijurajx/lanthorn" target="_blank">
-<text x="28" y="478" fill="#757a7c" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="11" font-weight="400" text-anchor="start" >02</text>
-<text x="55" y="478" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="13" font-weight="700" text-anchor="start" >LANTHORN</text>
-<text x="193" y="478" fill="#a6a8a7" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start" >Knowledge, explored by lamplight</text>
-</a>
-<a href="https://github.com/Rijurajx/prapti" target="_blank">
-<text x="28" y="507" fill="#757a7c" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="11" font-weight="400" text-anchor="start" >03</text>
-<text x="55" y="507" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="13" font-weight="700" text-anchor="start" >PRAPTI</text>
-<text x="193" y="507" fill="#a6a8a7" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start" >Entitlement discovery for citizens</text>
-</a>
-<a href="https://github.com/Rijurajx/Sentinel" target="_blank">
-<text x="490" y="449" fill="#757a7c" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="11" font-weight="400" text-anchor="start" >04</text>
-<text x="517" y="449" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="13" font-weight="700" text-anchor="start" >SENTINEL</text>
-<text x="655" y="449" fill="#a6a8a7" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start" >Financial threat intelligence</text>
-</a>
-<a href="https://github.com/Rijurajx/SafePay" target="_blank">
-<text x="490" y="478" fill="#757a7c" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="11" font-weight="400" text-anchor="start" >05</text>
-<text x="517" y="478" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="13" font-weight="700" text-anchor="start" >SAFEPAY</text>
-<text x="655" y="478" fill="#a6a8a7" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start" >Secure payment &amp; fraud protection</text>
-</a>
-<a href="https://github.com/Rijurajx/scenesetu" target="_blank">
-<text x="490" y="507" fill="#757a7c" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="11" font-weight="400" text-anchor="start" >06</text>
-<text x="517" y="507" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="13" font-weight="700" text-anchor="start" >SCENESETU</text>
-<text x="655" y="507" fill="#a6a8a7" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start" >AI content ops &amp; campaign engine</text>
-</a>
-<path d="M24 523 L936 523" fill="none" stroke="#34383a" stroke-width="1" />
-<text x="28" y="547" fill="#757a7c" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="12" font-weight="700" text-anchor="start" >03 / PUBLIC GITHUB TELEMETRY</text>
-<text x="932" y="547" fill="#757a7c" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="11" font-weight="400" text-anchor="end" >SNAPSHOT / 2026-12-08</text>
-<text x="28" y="583" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="31" font-weight="700" text-anchor="start" >38</text>
-<text x="28" y="604" fill="#a6a8a7" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="12" font-weight="400" text-anchor="start" >PUBLIC REPOSITORIES</text>
-<text x="345" y="583" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="31" font-weight="700" text-anchor="start" >5</text>
-<text x="345" y="604" fill="#a6a8a7" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="12" font-weight="400" text-anchor="start" >FOLLOWERS</text>
-<text x="662" y="583" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="31" font-weight="700" text-anchor="start" >—</text>
-<text x="662" y="604" fill="#a6a8a7" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="12" font-weight="400" text-anchor="start" >STARS EARNED*</text>
-<path d="M324 560 L324 608" fill="none" stroke="#34383a" stroke-width="1" />
-<path d="M641 560 L641 608" fill="none" stroke="#34383a" stroke-width="1" />
-<text x="28" y="623" fill="#757a7c" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" font-weight="400" text-anchor="start" >* Owned, non-fork public repositories. Unavailable values shown as —.</text>
-<path d="M24 635 L936 635" fill="none" stroke="#34383a" stroke-width="1" />
-<text x="28" y="656" fill="#ecece8" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="12" font-weight="700" text-anchor="start" >THE WORK IS NEVER FINISHED.</text>
-<text x="932" y="656" fill="#a6a8a7" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="11" font-weight="400" text-anchor="end" >OBSERVE / MODEL / BUILD / REPEAT</text>
+<path d="M24 395 L936 395" fill="none" stroke="#34383a" stroke-width="1" />
+<text x="28" y="416" fill="#757a7c" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="12" font-weight="700" text-anchor="start" >02 / FIELD EXPERIMENTS</text>
+<text x="932" y="416" fill="#757a7c" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="11" font-weight="400" text-anchor="end" >SELECTED WORK</text>
 </svg>
